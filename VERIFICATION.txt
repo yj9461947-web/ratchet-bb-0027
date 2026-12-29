@@ -1,0 +1,17 @@
+$ blender -b --factory-startup --disable-autoexec --python-exit-code 11 RATCHET.blend -P verify_motion.py
+TOSS [(1, 0), (98, -1), (137, 1), (261, -1), (304, 0), (421, -1), (468, 1)] 519 4.4229096411632984e-07 129 0.06237679077347923 0.6350282947681469 1.3322676295501878e-15 7.294981185561459e-07
+PROJECTION 135 0 [] 0.1922471523284912 SIGHT 540 []
+ROT ('Joi | performer / Grip.R', (13.798087383923443, 420))
+ARC {'frames': [97, 137], 'seconds': 1.6666666666666667, 'from_x_m': -1.3700000047683716, 'to_x_m': 1.3700000047683716, 'turns': 1.0000000000000002, 'apex_frame': 117, 'apex_z_m': 1.8933333158493042, 'average_acceleration': -1.6800032395582933}
+ARC {'frames': [260, 304], 'seconds': 1.8333333333333333, 'from_x_m': 1.3700000047683716, 'to_x_m': -1.3700000047683716, 'turns': -1.0000000000000002, 'apex_frame': 282, 'apex_z_m': 2.0158333778381348, 'average_acceleration': -1.6800011923146803}
+ARC {'frames': [420, 468], 'seconds': 2.0, 'from_x_m': -1.3700000047683716, 'to_x_m': 1.3700000047683716, 'turns': 2.0, 'apex_frame': 444, 'apex_z_m': 2.1500000953674316, 'average_acceleration': -1.680002415433843}
+FULL BODY (0.03839230537414551, 188, 0.294) 0 [] []
+METRICS ('Joi | performer / Grip.R', (13.798087383923443, 420)) 3.8628224721001747e-07 -2.782344818152982e-07 0.6089013074214695
+PASS 1131 40
+
+$ blender -b --factory-startup --disable-autoexec --python-exit-code 11 relocated/RATCHET.blend -P portable_check.py
+PORTABLE native objects 1131 actions 40 files []
+PASS relocation {"test": "Isolated folder on same computer, factory startup, no autoexec, CPU", "frame": 444, "size": [640, 360], "camera": "S07 / Double", "hash": "38acea6a1e796eb8d17d1d2ba56e7d9e47e8429563e86d1e493c289bc41db83b", "objects": 1131, "actions": 40, "materials": 33, "rigs": 2, "shots": 9, "external_inputs": [], "project_relative_output": "//../04_render/S01/S01_####", "cpu_frame_bytes": 1130611}
+
+$ python -B verify_files.py
+PASS RATCHET ALL 716 files 2889304132 bytes 648 original frames indexed

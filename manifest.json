@@ -1,0 +1,5311 @@
+{
+  "project": "RATCHET",
+  "title": "三次传递",
+  "brief_ref": "BB-0027/2730",
+  "synopsis": "环形空间站的检修舱，一支亮黄棘轮扳手要在两个工位之间走三趟。左侧的 Joi 先把它抛给右侧的 Kit，Kit 检查后旋回，Joi 再将它抛出两圈。每次接住后，对应工位灯亮起。第三盏灯亮，舱外太阳帆展开。",
+  "frame_count": 648,
+  "fps": 24,
+  "duration_seconds": 27.0,
+  "unit": "METRIC",
+  "unit_scale": 1.0,
+  "blender": "4.5.18 LTS",
+  "native": "01_project/RATCHET.blend",
+  "source_sha256": "38acea6a1e796eb8d17d1d2ba56e7d9e47e8429563e86d1e493c289bc41db83b",
+  "rigs": 2,
+  "shots": [
+    {
+      "shot": "S01",
+      "inclusive_start": "1",
+      "middle": "32",
+      "inclusive_end": "63",
+      "frame_count": "63",
+      "seconds": "2.625000",
+      "camera": "S01 / Shift change",
+      "action": "观察窗外行星掠过，左工位操作员举起棘轮扳手",
+      "camera_move": "穿过前景地板导轨，绕向两人正面",
+      "sequence": "04_render/S01/",
+      "preview": "08_preview/S01/S01.mp4"
+    },
+    {
+      "shot": "S02",
+      "inclusive_start": "64",
+      "middle": "115",
+      "inclusive_end": "167",
+      "frame_count": "104",
+      "seconds": "4.333333",
+      "camera": "S02 / Across",
+      "action": "第一次高抛从左向右，工具自转一周，接住时一号灯亮",
+      "camera_move": "沿舱壁向右移，保持起手和落手同框",
+      "sequence": "04_render/S02/",
+      "preview": "08_preview/S02/S02.mp4"
+    },
+    {
+      "shot": "S03",
+      "inclusive_start": "168",
+      "middle": "187",
+      "inclusive_end": "206",
+      "frame_count": "39",
+      "seconds": "1.625000",
+      "camera": "S03 / Index",
+      "action": "右工位侧身检查棘轮套筒",
+      "camera_move": "斜侧推向接收者的手臂",
+      "sequence": "04_render/S03/",
+      "preview": "08_preview/S03/S03.mp4"
+    },
+    {
+      "shot": "S04",
+      "inclusive_start": "207",
+      "middle": "215",
+      "inclusive_end": "224",
+      "frame_count": "18",
+      "seconds": "0.750000",
+      "camera": "S04 / Tap",
+      "action": "食指旁黄黑握柄转向，套筒露出内六角",
+      "camera_move": "近景短推，第二次送出前切回全景",
+      "sequence": "04_render/S04/",
+      "preview": "08_preview/S04/S04.mp4"
+    },
+    {
+      "shot": "S05",
+      "inclusive_start": "225",
+      "middle": "280",
+      "inclusive_end": "336",
+      "frame_count": "112",
+      "seconds": "4.666667",
+      "camera": "S05 / Back",
+      "action": "第二次回传从右向左，扳手逆向转一周",
+      "camera_move": "由斜前方升高，跟完整一趟过舱轨迹",
+      "sequence": "04_render/S05/",
+      "preview": "08_preview/S05/S05.mp4"
+    },
+    {
+      "shot": "S06",
+      "inclusive_start": "337",
+      "middle": "361",
+      "inclusive_end": "385",
+      "frame_count": "49",
+      "seconds": "2.041667",
+      "camera": "S06 / Ready",
+      "action": "左工位瞄向同伴，再次压腕蓄力",
+      "camera_move": "低机位推向左工位，带出两盏灯",
+      "sequence": "04_render/S06/",
+      "preview": "08_preview/S06/S06.mp4"
+    },
+    {
+      "shot": "S07",
+      "inclusive_start": "386",
+      "middle": "441",
+      "inclusive_end": "497",
+      "frame_count": "112",
+      "seconds": "4.666667",
+      "camera": "S07 / Double",
+      "action": "第三次出手，工具在空中连续翻转两周",
+      "camera_move": "单镜横移跟住最高点及接住后的屈肘",
+      "sequence": "04_render/S07/",
+      "preview": "08_preview/S07/S07.mp4"
+    },
+    {
+      "shot": "S08",
+      "inclusive_start": "498",
+      "middle": "523",
+      "inclusive_end": "548",
+      "frame_count": "51",
+      "seconds": "2.125000",
+      "camera": "S08 / Click",
+      "action": "接收方收稳工具，朝另一名技师示意",
+      "camera_move": "近景从握柄移向头部",
+      "sequence": "04_render/S08/",
+      "preview": "08_preview/S08/S08.mp4"
+    },
+    {
+      "shot": "S09",
+      "inclusive_start": "549",
+      "middle": "598",
+      "inclusive_end": "648",
+      "frame_count": "100",
+      "seconds": "4.166667",
+      "camera": "S09 / All green",
+      "action": "第三盏灯已亮，窗外两片太阳帆张开",
+      "camera_move": "移到正面全景，拉远交代检修舱",
+      "sequence": "04_render/S09/",
+      "preview": "08_preview/S09/S09.mp4"
+    }
+  ],
+  "frame_encoding": "16-bit RGB PNG",
+  "resolution": [
+    1280,
+    720
+  ],
+  "render_engine": "Cycles",
+  "samples": 12,
+  "denoising": true,
+  "color_transform": "AgX",
+  "look": "AgX - Medium High Contrast",
+  "exposure": -0.37,
+  "master": "07_output/RATCHET.mp4",
+  "audio_tracks": 0,
+  "edit": "Native timeline camera markers, lossless source PNGs, FFmpeg for H.264 review",
+  "externals": [],
+  "third_party_assets": [],
+  "fonts": "Blender built-in only",
+  "script_autorun": false,
+  "cache_dependencies": [],
+  "provenance": "AI-assisted original scene, animation, code, render and review media. No client data or third-party source footage.",
+  "rights": {
+    "record": "RIGHTS.md",
+    "bill_of_materials": "THIRD-PARTY.csv",
+    "scope": "SCOPE.md",
+    "limits": "Subject to agreed order and applicable terms. No grant for training models that compete with OpenAI."
+  },
+  "primary_archive": "RATCHET-00-core.zip",
+  "frame_archives": [
+    {
+      "archive": "RATCHET-S01-F0001.zip",
+      "shot": 1,
+      "first": 1,
+      "last": 44,
+      "content_bytes": 191250768
+    },
+    {
+      "archive": "RATCHET-S01-F0045.zip",
+      "shot": 1,
+      "first": 45,
+      "last": 63,
+      "content_bytes": 83491478
+    },
+    {
+      "archive": "RATCHET-S02-F0064.zip",
+      "shot": 2,
+      "first": 64,
+      "last": 106,
+      "content_bytes": 188495225
+    },
+    {
+      "archive": "RATCHET-S02-F0107.zip",
+      "shot": 2,
+      "first": 107,
+      "last": 150,
+      "content_bytes": 191605566
+    },
+    {
+      "archive": "RATCHET-S02-F0151.zip",
+      "shot": 2,
+      "first": 151,
+      "last": 167,
+      "content_bytes": 74374670
+    },
+    {
+      "archive": "RATCHET-S03-F0168.zip",
+      "shot": 3,
+      "first": 168,
+      "last": 206,
+      "content_bytes": 167273349
+    },
+    {
+      "archive": "RATCHET-S04-F0207.zip",
+      "shot": 4,
+      "first": 207,
+      "last": 224,
+      "content_bytes": 77843748
+    },
+    {
+      "archive": "RATCHET-S05-F0225.zip",
+      "shot": 5,
+      "first": 225,
+      "last": 267,
+      "content_bytes": 188084739
+    },
+    {
+      "archive": "RATCHET-S05-F0268.zip",
+      "shot": 5,
+      "first": 268,
+      "last": 310,
+      "content_bytes": 189216984
+    },
+    {
+      "archive": "RATCHET-S05-F0311.zip",
+      "shot": 5,
+      "first": 311,
+      "last": 336,
+      "content_bytes": 115797924
+    },
+    {
+      "archive": "RATCHET-S06-F0337.zip",
+      "shot": 6,
+      "first": 337,
+      "last": 382,
+      "content_bytes": 188877229
+    },
+    {
+      "archive": "RATCHET-S06-F0383.zip",
+      "shot": 6,
+      "first": 383,
+      "last": 385,
+      "content_bytes": 11920305
+    },
+    {
+      "archive": "RATCHET-S07-F0386.zip",
+      "shot": 7,
+      "first": 386,
+      "last": 429,
+      "content_bytes": 189233486
+    },
+    {
+      "archive": "RATCHET-S07-F0430.zip",
+      "shot": 7,
+      "first": 430,
+      "last": 473,
+      "content_bytes": 188292036
+    },
+    {
+      "archive": "RATCHET-S07-F0474.zip",
+      "shot": 7,
+      "first": 474,
+      "last": 497,
+      "content_bytes": 103389446
+    },
+    {
+      "archive": "RATCHET-S08-F0498.zip",
+      "shot": 8,
+      "first": 498,
+      "last": 541,
+      "content_bytes": 188893997
+    },
+    {
+      "archive": "RATCHET-S08-F0542.zip",
+      "shot": 8,
+      "first": 542,
+      "last": 548,
+      "content_bytes": 29865144
+    },
+    {
+      "archive": "RATCHET-S09-F0549.zip",
+      "shot": 9,
+      "first": 549,
+      "last": 591,
+      "content_bytes": 189812938
+    },
+    {
+      "archive": "RATCHET-S09-F0592.zip",
+      "shot": 9,
+      "first": 592,
+      "last": 635,
+      "content_bytes": 191552579
+    },
+    {
+      "archive": "RATCHET-S09-F0636.zip",
+      "shot": 9,
+      "first": 636,
+      "last": 648,
+      "content_bytes": 56793625
+    }
+  ],
+  "files": [
+    {
+      "path": "01_project/RATCHET.blend",
+      "bytes": 2667665,
+      "sha256": "38acea6a1e796eb8d17d1d2ba56e7d9e47e8429563e86d1e493c289bc41db83b",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Blender 4.5.18 LTS | editable project"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6168,
+      "sha256": "3aed15d55679fbf58ff3d061ef0314326886f92a96a27b801204f136c9ad2a9b",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Production notes or license evidence"
+    },
+    {
+      "path": "RIGHTS.md",
+      "bytes": 1968,
+      "sha256": "d7530aec6b6dfc03a49b7eb557badf98f8830c256b0d77862b812bf931d2b942",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Production notes or license evidence"
+    },
+    {
+      "path": "SCOPE.md",
+      "bytes": 1323,
+      "sha256": "e259d3a6dc51efca0faf46d3f5f4bb0d6d9f50dec04b1c9940208cc9e1a5a154",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Production notes or license evidence"
+    },
+    {
+      "path": "THIRD-PARTY.csv",
+      "bytes": 544,
+      "sha256": "384210061f43e66e74fe353d3c80caa12db73eecfbb4dc19d7e6020845adc246",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Production notes or license evidence"
+    },
+    {
+      "path": "shotlist.csv",
+      "bytes": 1668,
+      "sha256": "9008b78b7cc00d44fec406ea2b4c6459faf1f781c1298d334bd478aea9705d8b",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Production notes or license evidence"
+    },
+    {
+      "path": "02_assets/README.md",
+      "bytes": 184,
+      "sha256": "6d263ba7da36c26ca209a84abdd99f2ece8a9383870714681c32561d57307ced",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Production notes or license evidence"
+    },
+    {
+      "path": "03_cache/README.md",
+      "bytes": 184,
+      "sha256": "34b36a4e91accfd9f7c941d385bc2f9c50a9b960150ab8dc0ea88e9a78797e6f",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Production notes or license evidence"
+    },
+    {
+      "path": "05_edit/README.md",
+      "bytes": 178,
+      "sha256": "4a63c6befbd73d1ea264f779bda002fa8daf83fa429f6aa02d53d4a7034b7ff3",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Production notes or license evidence"
+    },
+    {
+      "path": "06_audio/README.md",
+      "bytes": 88,
+      "sha256": "3123cf6ab25fe7666e420f423c96c326147996a60f93506f8b6498908486009d",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Production notes or license evidence"
+    },
+    {
+      "path": "create.py",
+      "bytes": 37990,
+      "sha256": "a05285deb531cc830bf8098c4eb71bce519fbec4236c258bbac868e62a276d2d",
+      "archive": "RATCHET-00-core.zip",
+      "role": "AI-assisted original production code"
+    },
+    {
+      "path": "pathsolve.py",
+      "bytes": 6551,
+      "sha256": "aff6c369172ab51371173d96ed5b0db4c713a6a8cd97475888a406adfe13bf40",
+      "archive": "RATCHET-00-core.zip",
+      "role": "AI-assisted original production code"
+    },
+    {
+      "path": "verify_motion.py",
+      "bytes": 8730,
+      "sha256": "5c684f0d42d00bfdf3695e0c1ceb2a45e7f735b8e6248b75adbcb0da17a002fc",
+      "archive": "RATCHET-00-core.zip",
+      "role": "AI-assisted original production code"
+    },
+    {
+      "path": "render_frames.py",
+      "bytes": 3199,
+      "sha256": "7444c048210ef8e1081b9517c7087d3a826263e3de6a56fc1346ca08f4d80221",
+      "archive": "RATCHET-00-core.zip",
+      "role": "AI-assisted original production code"
+    },
+    {
+      "path": "encode.py",
+      "bytes": 8489,
+      "sha256": "5f78d317bc607244fb8535aabe044808e9272bec356cbd63ae4e41677bd2e314",
+      "archive": "RATCHET-00-core.zip",
+      "role": "AI-assisted original production code"
+    },
+    {
+      "path": "portable_check.py",
+      "bytes": 2493,
+      "sha256": "8de144cb2b3ae839c1066bd336e418fb3c3fe24e75dd3260118ab0e8b6d8cce0",
+      "archive": "RATCHET-00-core.zip",
+      "role": "AI-assisted original production code"
+    },
+    {
+      "path": "verify_files.py",
+      "bytes": 2065,
+      "sha256": "b18c1585d843ce52a11fb6072aad6297891d5f0bbd4ef1a2731ca14e19791aa8",
+      "archive": "RATCHET-00-core.zip",
+      "role": "AI-assisted original production code"
+    },
+    {
+      "path": "08_preview/motion_checks.json",
+      "bytes": 11792,
+      "sha256": "9b0e36c2fc833e2c171219d1f6e0f559bd0411362cd9e1d94d48c5f6117cecd9",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Local validation of the native project"
+    },
+    {
+      "path": "08_preview/portable.json",
+      "bytes": 455,
+      "sha256": "f5fe88d7f8cff38439e9415a72e4fefb91c944ccca0886d3e45bf9e5d38d8d2b",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Local validation of the native project"
+    },
+    {
+      "path": "08_preview/S01/match-0032.png",
+      "bytes": 608681,
+      "sha256": "33554e8f9adb14b447fcd8fc77abc0a917da5cfb82a931256e7c279a78a2075b",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Rendered preview | S01"
+    },
+    {
+      "path": "08_preview/S01/source-0032.png",
+      "bytes": 4342900,
+      "sha256": "979a91d83dc6f02968041997d01d646e976c99b5e7f8453c5a1f181ebd954aa6",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Rendered preview | S01"
+    },
+    {
+      "path": "08_preview/S01/contact-0001-0032-0063.png",
+      "bytes": 563746,
+      "sha256": "59e3a1b693ab0d200c708e8f4d8740392d0317f46ab6a62d2c67dc8f3d866fbf",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Rendered preview | S01"
+    },
+    {
+      "path": "08_preview/S01/S01.mp4",
+      "bytes": 174181,
+      "sha256": "e97860efefdb186446c55fd25a4569d2b977d23e1d89c75370e054522859d7ca",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Silent review proxy"
+    },
+    {
+      "path": "08_preview/S01/check.json",
+      "bytes": 2505,
+      "sha256": "ca10fba4417c9308ebc6b3e56c736d8ba135d004389e1fa61f26206277b1f622",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Decode and timing check"
+    },
+    {
+      "path": "08_preview/S02/match-0115.png",
+      "bytes": 609950,
+      "sha256": "0755bec79741b67c6441150f5e4019af7635c825d619f9cf2181442606a491aa",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Rendered preview | S02"
+    },
+    {
+      "path": "08_preview/S02/source-0115.png",
+      "bytes": 4348985,
+      "sha256": "5c25aa610642c652980b818318f3f9600bca81b1161390933ce6c3f2a69ba064",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Rendered preview | S02"
+    },
+    {
+      "path": "08_preview/S02/contact-0064-0115-0167.png",
+      "bytes": 568358,
+      "sha256": "dae20bbcd1a13fe164700d18e95799b8b58557e7241ea79d490be5f82d3688b6",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Rendered preview | S02"
+    },
+    {
+      "path": "08_preview/S02/S02.mp4",
+      "bytes": 288761,
+      "sha256": "aa2e0335d1158a95eb60d9d77b6c7b11b921cf38d18ac75c6aeebd86a243b206",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Silent review proxy"
+    },
+    {
+      "path": "08_preview/S02/check.json",
+      "bytes": 3698,
+      "sha256": "45a5f334618e963916ec0250be0a9e20d689dbda8dd29396d9c9cacc8c0cfa26",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Decode and timing check"
+    },
+    {
+      "path": "08_preview/S03/match-0187.png",
+      "bytes": 579845,
+      "sha256": "28effabe0133bda347ad8f7fabc5585262958c91d95c78edbe389edadfe5f928",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Rendered preview | S03"
+    },
+    {
+      "path": "08_preview/S03/source-0187.png",
+      "bytes": 4291905,
+      "sha256": "6258967632ececabeb3ef552698ee9123802205c0dad7dba9503c2797b330a6f",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Rendered preview | S03"
+    },
+    {
+      "path": "08_preview/S03/contact-0168-0187-0206.png",
+      "bytes": 532552,
+      "sha256": "2456f00bbae45bbced429a3f23f6ac8bd5fbe5760e3cc3b30beb6710dafb7517",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Rendered preview | S03"
+    },
+    {
+      "path": "08_preview/S03/S03.mp4",
+      "bytes": 99344,
+      "sha256": "f304e6572bbdf3525b8a7111c039f51b388e8e4935ab243d645a6d350e9bacf7",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Silent review proxy"
+    },
+    {
+      "path": "08_preview/S03/check.json",
+      "bytes": 1814,
+      "sha256": "ec2d8403148b0f26fc317c7c1200e1d4e37d5f4bcd72821ba3963e91ae2e0b78",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Decode and timing check"
+    },
+    {
+      "path": "08_preview/S04/match-0215.png",
+      "bytes": 586190,
+      "sha256": "8ab1c546eb71a73f91a874d1946205841cde893f6d49d9e24e4b70d0317b1de7",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Rendered preview | S04"
+    },
+    {
+      "path": "08_preview/S04/source-0215.png",
+      "bytes": 4313046,
+      "sha256": "1537c46763b54670469247cc5a74569cd57b96fddb1855f97c037e876508ac1a",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Rendered preview | S04"
+    },
+    {
+      "path": "08_preview/S04/contact-0207-0215-0224.png",
+      "bytes": 541512,
+      "sha256": "82a3b6af183c1e722ce21c300e0e6be99ed1ca8e5d79f0ab5ee9e09cff6595d8",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Rendered preview | S04"
+    },
+    {
+      "path": "08_preview/S04/S04.mp4",
+      "bytes": 49745,
+      "sha256": "1951bf82f29aadd00f07f7e295a7e7e051fcdb59a0af70d5d72c1800a4227923",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Silent review proxy"
+    },
+    {
+      "path": "08_preview/S04/check.json",
+      "bytes": 1209,
+      "sha256": "f362ae361737f7afa1ee4422e412dfc4d162d38ee968315030b58592105f799d",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Decode and timing check"
+    },
+    {
+      "path": "08_preview/S05/match-0280.png",
+      "bytes": 629085,
+      "sha256": "745c133ed35dc5600984a4a6a762f7646771b569096a9974af5993021fff7b1b",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Rendered preview | S05"
+    },
+    {
+      "path": "08_preview/S05/source-0280.png",
+      "bytes": 4384774,
+      "sha256": "8af315da6251227495bd2ca2eb83a94499f2c00a5adb8c50125b22c1f66b8949",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Rendered preview | S05"
+    },
+    {
+      "path": "08_preview/S05/contact-0225-0280-0336.png",
+      "bytes": 587705,
+      "sha256": "500e866317aca030619f00da16f645b71cd680bab5a21c39f1b6d9021260bea8",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Rendered preview | S05"
+    },
+    {
+      "path": "08_preview/S05/S05.mp4",
+      "bytes": 305883,
+      "sha256": "83e06094f66a738f8e4664e953bd6d1c5fe0f31f2fc065b6d775fc0c88f4720f",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Silent review proxy"
+    },
+    {
+      "path": "08_preview/S05/check.json",
+      "bytes": 3939,
+      "sha256": "dd384ce64a69fee0f9a95dab2165a4fc50463af2ec7781e2caae4f9e8851b958",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Decode and timing check"
+    },
+    {
+      "path": "08_preview/S06/match-0361.png",
+      "bytes": 526595,
+      "sha256": "4a56e91b9daf27e2257cd189ac9ef0678661b78f985bfe5a25032fffc9ec32a8",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Rendered preview | S06"
+    },
+    {
+      "path": "08_preview/S06/source-0361.png",
+      "bytes": 4115814,
+      "sha256": "e3df610dd50e713469c456dca8ba8df85161747d3876c29b366a850a41eb957d",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Rendered preview | S06"
+    },
+    {
+      "path": "08_preview/S06/contact-0337-0361-0385.png",
+      "bytes": 460237,
+      "sha256": "23586434858a3964ebd1dc41d33022ec95a64332159df15253a660a0552498b7",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Rendered preview | S06"
+    },
+    {
+      "path": "08_preview/S06/S06.mp4",
+      "bytes": 119460,
+      "sha256": "6cd98216dfd5e0b6d56ca84d7b4f04e8e764315340c532409ff8daf2c998bdc3",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Silent review proxy"
+    },
+    {
+      "path": "08_preview/S06/check.json",
+      "bytes": 2117,
+      "sha256": "1cfba00a545933a9283c4146815b243ad635245f02a3826104b5f98e0a102763",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Decode and timing check"
+    },
+    {
+      "path": "08_preview/S07/match-0441.png",
+      "bytes": 578703,
+      "sha256": "0343fd68e23e958e7ce6e14ec2875b415a1008f95c573b8b8c4a1040caca313c",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Rendered preview | S07"
+    },
+    {
+      "path": "08_preview/S07/source-0441.png",
+      "bytes": 4276987,
+      "sha256": "9c57c8389306aa1e1423d059d98050d22c6993321af3d1096a32ab975c8ac8a2",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Rendered preview | S07"
+    },
+    {
+      "path": "08_preview/S07/contact-0386-0441-0497.png",
+      "bytes": 540848,
+      "sha256": "f31ce88e73c35436336661850d5f5cd7bdd6b279ec6458feea811d8721a6fe1b",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Rendered preview | S07"
+    },
+    {
+      "path": "08_preview/S07/S07.mp4",
+      "bytes": 312422,
+      "sha256": "88e969f8d7a92cdb19951cd6ccb6b68360c7f3e738dda80aba8fdeffda034bbc",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Silent review proxy"
+    },
+    {
+      "path": "08_preview/S07/check.json",
+      "bytes": 3940,
+      "sha256": "28b8b6b6dfe6940da9bae0ef814cea4b16ab4b91c33f33089c1866efd4303f8b",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Decode and timing check"
+    },
+    {
+      "path": "08_preview/S08/match-0523.png",
+      "bytes": 572025,
+      "sha256": "c64618c671771b7f75aadf1e2643c03d9e6d1cc018c3a123e8581de10481b959",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Rendered preview | S08"
+    },
+    {
+      "path": "08_preview/S08/source-0523.png",
+      "bytes": 4252920,
+      "sha256": "3bbc48c7cfa8332abddaa36c493609bc0850973e0205f62cd3f78cc67ff49333",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Rendered preview | S08"
+    },
+    {
+      "path": "08_preview/S08/contact-0498-0523-0548.png",
+      "bytes": 530830,
+      "sha256": "1f6f504c6a21b44a81662f81cffe075f8a85b88406a859493cb4d8876d289772",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Rendered preview | S08"
+    },
+    {
+      "path": "08_preview/S08/S08.mp4",
+      "bytes": 125560,
+      "sha256": "efc8d6030ca3a006518ca2afc0c231179366d63674f13a7631f390f23aa476e3",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Silent review proxy"
+    },
+    {
+      "path": "08_preview/S08/check.json",
+      "bytes": 2162,
+      "sha256": "22ee2241007841616dc9d82691213e3582dbfd7992bb9e5940a78d31ababad6a",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Decode and timing check"
+    },
+    {
+      "path": "08_preview/S09/match-0598.png",
+      "bytes": 615132,
+      "sha256": "a614171c5b15557ecc57f6e9005e626aa61fb2a3304439e9a1c05617098b17c9",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Rendered preview | S09"
+    },
+    {
+      "path": "08_preview/S09/source-0598.png",
+      "bytes": 4351845,
+      "sha256": "597026fcca0bc2eec50f2bb4932c79a76918c1c0f636eb52f293710e4f07ba0c",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Rendered preview | S09"
+    },
+    {
+      "path": "08_preview/S09/contact-0549-0598-0648.png",
+      "bytes": 581885,
+      "sha256": "8c76cd0cacdc568a920121741d5d1c3e56e1cee132132a1f4bd13e13942c9112",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Rendered preview | S09"
+    },
+    {
+      "path": "08_preview/S09/S09.mp4",
+      "bytes": 262551,
+      "sha256": "97248805fd6a20bb93b258a3ef36ff9d3c6bb17c04ba0579b61287fe4669d9e7",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Silent review proxy"
+    },
+    {
+      "path": "08_preview/S09/check.json",
+      "bytes": 3589,
+      "sha256": "ccd340533a12b513fc0efe52547bc9acc9c50d8eea655e9b35f3e4b3e2fb6d85",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Decode and timing check"
+    },
+    {
+      "path": "07_output/RATCHET.mp4",
+      "bytes": 29612950,
+      "sha256": "3764072b1453074f78172d0ad9e25ded5ff6bde9a32a8d6175600335d0a26457",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Silent H.264 master"
+    },
+    {
+      "path": "08_preview/master_check.json",
+      "bytes": 19405,
+      "sha256": "847a576b84bc01476ff868d9e3187258070f20cbf3bf3c5a6788cbfe6fc650c7",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Decode and timing check"
+    },
+    {
+      "path": "04_render/project.sha256",
+      "bytes": 66,
+      "sha256": "93c638489047287132bafed4a81c03c904aa692afb602c547f12599bcfae2d14",
+      "archive": "RATCHET-00-core.zip",
+      "role": "Source project identity"
+    },
+    {
+      "path": "04_render/S01/S01_0001.png",
+      "bytes": 4340823,
+      "sha256": "f86a04f8c505d761dd5d8427d31ac3d47e11405689c4d018782f1fb6222c3abf",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0002.png",
+      "bytes": 4341742,
+      "sha256": "513f4c47e360746ec87e9aae538e71733cb3b97e319edbe86cb8861c2ba721b6",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0003.png",
+      "bytes": 4342780,
+      "sha256": "3635a768f12d6dd2240e652bccb355fac01ba5f653ef574981e1fdc7b90a9d70",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0004.png",
+      "bytes": 4342674,
+      "sha256": "d1503c937a965f55d659731b8cb9009bee44f35a8899a74bcb50015bc160faef",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0005.png",
+      "bytes": 4345239,
+      "sha256": "77ecf4264f0067c6d3878c3a9b8e631e509f49df70ba75040cc290919ad38c5c",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0006.png",
+      "bytes": 4345230,
+      "sha256": "0cbe325e9c6e0218d4992a9faf805070e9583653d4c165e420f30d7fc2a4c884",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0007.png",
+      "bytes": 4344475,
+      "sha256": "a37e176f06b4af57b2e7788e2fc01588720706b1b7484f0f861aaadb5d47f0d4",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0008.png",
+      "bytes": 4344754,
+      "sha256": "e12bf4cb9e9b72804a9444b1a4cc779e63f9d29cea9d34a37100338043774412",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0009.png",
+      "bytes": 4343621,
+      "sha256": "d30349b3580eface47de212ccc7fd83931c6fb3d88153b76d4362ce0d1790fb6",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0010.png",
+      "bytes": 4342174,
+      "sha256": "248261e0db1a852d611c9be4e38000e606755e68ac15e3b45ca1bc462a332934",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0011.png",
+      "bytes": 4336675,
+      "sha256": "4ac6e3701c6809e83440e8fda1c36eb933cd225a38ccc69d15c3b26f36fa23e9",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0012.png",
+      "bytes": 4337046,
+      "sha256": "d0344b72a00c1d8fdeacf93692583818bc4ab7b088ae64860fc6d28fcb259293",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0013.png",
+      "bytes": 4338636,
+      "sha256": "c50c2033489d6b84028510616d1313a84cee9addd43f61343a5e9f4438518763",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0014.png",
+      "bytes": 4338465,
+      "sha256": "8bf302dea669b03250e3c3c5bf042dd06ebad5d3708a5b39dc86fed8f26db848",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0015.png",
+      "bytes": 4339913,
+      "sha256": "464099da95e9bd7b1684aea888f8c6b20d7cd246cad99e648584611192cb76e0",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0016.png",
+      "bytes": 4340446,
+      "sha256": "097b4721faee85c0bafac86bbdd2d373d444629f30d10cf5b3dedd75e1bad15e",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0017.png",
+      "bytes": 4339701,
+      "sha256": "184ada5b49625762904e775b1111cd0df733f1b9e412a3348e809d9914bce7a1",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0018.png",
+      "bytes": 4341520,
+      "sha256": "62b3608be807038b06a8e149e4541f012977139428792e0b74a38a6060530948",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0019.png",
+      "bytes": 4341048,
+      "sha256": "ab9c796210d7a7f335615b6535c26bd75ea2f72f13b21a4649c729f7a58a4d87",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0020.png",
+      "bytes": 4344313,
+      "sha256": "09386d1467b465736c412db00c5ba9bb8ebb5cec9b9c607d2b95701ed8f56609",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0021.png",
+      "bytes": 4345389,
+      "sha256": "e479969d31e55836aa1d03dd4613f90fcae37efb56fc59a2788576e85cf3c4b3",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0022.png",
+      "bytes": 4348851,
+      "sha256": "2a55d89a6c914524724202938f831214f36880149cc06be4f8f7eca38e91ae00",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0023.png",
+      "bytes": 4348383,
+      "sha256": "78580021df8a790cbfee099ad57c6c944389cc4136a4a4a974407071a2350a5e",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0024.png",
+      "bytes": 4349188,
+      "sha256": "50b16c9ca354fcd497dd388c091694c0849ea9c0f4acad37f419bf202eb6550c",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0025.png",
+      "bytes": 4348464,
+      "sha256": "211a9a6913062e5dfdf81e5255cb4ef760f97d043e8bb213dfe4dc33813b2415",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0026.png",
+      "bytes": 4348793,
+      "sha256": "04eb089352a0fecf65474dbb21e9027f28495fee1acd29b6c9c474fb484387cb",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0027.png",
+      "bytes": 4347763,
+      "sha256": "94b591789de583b01ced0f79abf933321b10d8d91bf919271a8a0dce49cbbf45",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0028.png",
+      "bytes": 4346337,
+      "sha256": "7edad041c1a14a9749417bf0f29558495b7a95d61c1fddb27bc94e9c1e5ba945",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0029.png",
+      "bytes": 4345576,
+      "sha256": "aee946f1b034ec9fb92c32b139eba3008792711ccb4fb56e36df6eb7edf66be5",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0030.png",
+      "bytes": 4343824,
+      "sha256": "3996b77aaab9582e102315036233a4cffb4a9d4db423736ecbe85136721c3b3f",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0031.png",
+      "bytes": 4341905,
+      "sha256": "3b73075bd72aa2c26d28bdee9a0c1fdc362758e18192fcc3d04f667c1ef8128e",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0032.png",
+      "bytes": 4342900,
+      "sha256": "979a91d83dc6f02968041997d01d646e976c99b5e7f8453c5a1f181ebd954aa6",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0033.png",
+      "bytes": 4344534,
+      "sha256": "d9e1e218546bbabbe98f26b060fbdf2d9d8f886d0d3005e8db07378717df9a37",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0034.png",
+      "bytes": 4341750,
+      "sha256": "1a9af645a63ae7b10517b17fb9eb5e5df0167b0187eda8fb7f451b7687a4f409",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0035.png",
+      "bytes": 4343510,
+      "sha256": "c5c79f2b9d6978e4c145e036583700878c0e181ee6e20f8364b5cadf3c309ed0",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0036.png",
+      "bytes": 4342979,
+      "sha256": "6a39b379f5721decfd63a8b9f157109adc4c105d77965a810d60637f7c112399",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0037.png",
+      "bytes": 4346575,
+      "sha256": "188184d02b2f78ff6ff91b9370c6832c46a71eaa5701c034df838e9f9c34983c",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0038.png",
+      "bytes": 4350755,
+      "sha256": "1a37e26947069334b117e86e8972d3657efd38f5a6337bb6ae5038d3a3cbb2a7",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0039.png",
+      "bytes": 4352792,
+      "sha256": "66c6f2aeaf77f6bbf95a695d0b72acf40cae13715e06121d73a98f40847e2ceb",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0040.png",
+      "bytes": 4358116,
+      "sha256": "e8184dbc4b05936b5dedfc26194c354b60b1af328e5d40210fd8d6380d5b7453",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0041.png",
+      "bytes": 4362935,
+      "sha256": "4362dac304b0f98bdd3d4b31591bf24f0aea4b8265a3226d70cbd4acbe3418ce",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0042.png",
+      "bytes": 4366987,
+      "sha256": "e6cc42590003579fb4ed48abdc52a34f8665842eb354abc2b9e63fc0f88b6dc8",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0043.png",
+      "bytes": 4373292,
+      "sha256": "042045b54046547bafc55716fda273d951f6bfbaae5cd2c598bd00442a0de26b",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0044.png",
+      "bytes": 4377895,
+      "sha256": "168d66bbc171176900b69c9daf6ad127f6a84972cb0d45bd9f03c71fa9b137f0",
+      "archive": "RATCHET-S01-F0001.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0045.png",
+      "bytes": 4383159,
+      "sha256": "af779e28382b408a435b903e28bda4fad08f252c05765f14b65fd763188ca42a",
+      "archive": "RATCHET-S01-F0045.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0046.png",
+      "bytes": 4387323,
+      "sha256": "730e4d1da65a6ee1033a7e75b8541adbb314bd9e0b057bac222bfe5f4c38f866",
+      "archive": "RATCHET-S01-F0045.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0047.png",
+      "bytes": 4390548,
+      "sha256": "f83a74b67d92db5b04e240aaab0ee4a542ffcc93c414514045d7a15181b34064",
+      "archive": "RATCHET-S01-F0045.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0048.png",
+      "bytes": 4395740,
+      "sha256": "e69b8f377bb76ab69c10affb373ee58fd429534594a663a59aa7fb1d76d270b8",
+      "archive": "RATCHET-S01-F0045.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0049.png",
+      "bytes": 4396056,
+      "sha256": "0525b90d7af80cbe989c0b56a1a9cecf054a64297a7b0e63698b432a8fda17d2",
+      "archive": "RATCHET-S01-F0045.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0050.png",
+      "bytes": 4395703,
+      "sha256": "a37557348ffa09446080590ef51b7c8fe604f4541bf0d0d3d4de29086f4df409",
+      "archive": "RATCHET-S01-F0045.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0051.png",
+      "bytes": 4395813,
+      "sha256": "67b6351602d0a2a233aff9dbf9e1b0b34f4316f1db8901bbda54426f11948091",
+      "archive": "RATCHET-S01-F0045.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0052.png",
+      "bytes": 4398612,
+      "sha256": "550c6082932f92b5fed76e4f1cc0da4f41722095cc65bf557d1cc611ae916f8d",
+      "archive": "RATCHET-S01-F0045.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0053.png",
+      "bytes": 4396689,
+      "sha256": "34ca9585e4f26be352094f8ceea54f48d9319e193b958b83c61c9f2c55aedee7",
+      "archive": "RATCHET-S01-F0045.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0054.png",
+      "bytes": 4397796,
+      "sha256": "45509c5f637b1b4b15a226e9cf4532b051ec231d2dd40ce5a031b970dd231c19",
+      "archive": "RATCHET-S01-F0045.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0055.png",
+      "bytes": 4394637,
+      "sha256": "b2da1a2535251288e37803bb3ca5d31dd39129c1230313a384bb6fa340c3c4fb",
+      "archive": "RATCHET-S01-F0045.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0056.png",
+      "bytes": 4393840,
+      "sha256": "a23f01ac1af4c45a7f6fdb057f391934268388f620e1970670695245ae439e1a",
+      "archive": "RATCHET-S01-F0045.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0057.png",
+      "bytes": 4395469,
+      "sha256": "c9a97f41e29838d3f2a9bc1af14cc9f689ce902d702d390de76c0eb2661675c1",
+      "archive": "RATCHET-S01-F0045.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0058.png",
+      "bytes": 4393955,
+      "sha256": "dfdc0492e8f4cabc709085d2c21eab8ed0fbdbc0e1a6be3a38271d0d4d42e5bc",
+      "archive": "RATCHET-S01-F0045.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0059.png",
+      "bytes": 4392877,
+      "sha256": "2377932934c115c4998057a669a4369d1d40dae652260108e4cf1dc80bc59373",
+      "archive": "RATCHET-S01-F0045.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0060.png",
+      "bytes": 4396620,
+      "sha256": "f9abd08da74e5a20ef7dc75758e1cdb47ec0cdbc3c388204c180eaae8f5a14ea",
+      "archive": "RATCHET-S01-F0045.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0061.png",
+      "bytes": 4395020,
+      "sha256": "363ea255536dabc187c0eabbec38c745b87351682259e16c75f5b769cf3f97d8",
+      "archive": "RATCHET-S01-F0045.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0062.png",
+      "bytes": 4395474,
+      "sha256": "787c5513e8f0322cb38833b157d31cf258715db86b4aeb433f6a568e858e1fab",
+      "archive": "RATCHET-S01-F0045.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S01/S01_0063.png",
+      "bytes": 4396147,
+      "sha256": "ee6e7ac67db722f13f5d0045cd6e46ebc7ae5baccef9d328abc0db0d73fd9f34",
+      "archive": "RATCHET-S01-F0045.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0064.png",
+      "bytes": 4379815,
+      "sha256": "29985fab17bd7066b57d1e678e8dd0f6fe1dcab39a23197e04e9cc65cb59d5ab",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0065.png",
+      "bytes": 4378740,
+      "sha256": "12cfc31fd721be013a3b79f1811f07c4bdec98f34a6501a7a4d8e2a2f7b1d05a",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0066.png",
+      "bytes": 4380165,
+      "sha256": "ef315b29f6a79982344c35d44123a213f34995cd2cb7691af35c4c0fe2b8c836",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0067.png",
+      "bytes": 4382019,
+      "sha256": "472d89b30c4d73d590dad4cdeb717556d5c1bde20aab9dc61fecb7dfdfbd271e",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0068.png",
+      "bytes": 4383462,
+      "sha256": "859b1d62f3f34a6b8b3620d09fb0f49f6b944dff7bb4f209e138045ea8afc47a",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0069.png",
+      "bytes": 4381451,
+      "sha256": "839e8942abc9f51a4b048cf4ae9a601f231d7cd902a4c078b30e5382b6715c3d",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0070.png",
+      "bytes": 4382579,
+      "sha256": "5c93d28bdd3dc0808aa62ec97dbc87fc5b1228539ddb5ecc6af9d492e8a8c8b4",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0071.png",
+      "bytes": 4385166,
+      "sha256": "10acda95df43a28b05da2203bde0ee60d04caf80d47a838d637c6985358f15f1",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0072.png",
+      "bytes": 4385156,
+      "sha256": "5a88f5bc43079a155b1049ffff12d74e7a65dc23d10ca360285051f644c44260",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0073.png",
+      "bytes": 4386461,
+      "sha256": "da2cd6ef9ccf25954979adbe4768bd4aab0343356b67fef39603ac394909e125",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0074.png",
+      "bytes": 4385790,
+      "sha256": "c558cf81b40769ee42c006019f8785864cdfb71901094ea662e6017ea401b85b",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0075.png",
+      "bytes": 4387632,
+      "sha256": "da232c961b9d789f6182f9deff47db0166b611f999f516e7ce1d4169c545e2d5",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0076.png",
+      "bytes": 4385338,
+      "sha256": "7fbc6dd4f58845612de9073e73e909b518c91d19ca822a2c315f710db640a990",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0077.png",
+      "bytes": 4388345,
+      "sha256": "e546cfd98f66f416efaa306f117bd057da1c276c79404d7a373ec83ed33834bd",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0078.png",
+      "bytes": 4386894,
+      "sha256": "1b48c99aaee37195d960ce5f7ff4a5a3762062ed60b50312d5f15d69ad419ffb",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0079.png",
+      "bytes": 4386051,
+      "sha256": "9da6dee2ab73a09f6e7930e57d79564f91c171d573c15608ae1a927d1fe0f6d0",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0080.png",
+      "bytes": 4386937,
+      "sha256": "92fa3012ff46663832daa627ed41a22235af69ab027202f3327824e24c5168f1",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0081.png",
+      "bytes": 4386442,
+      "sha256": "619d0589e6dbc2abd948b1ba86588b72a5a302543f4c153aac2c71d6f707afb2",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0082.png",
+      "bytes": 4386718,
+      "sha256": "2be03b6594535c3871fef046bf250876764a45f5744dce2cf92b75da7b5da4d2",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0083.png",
+      "bytes": 4387258,
+      "sha256": "98591661a4a21afae8f9a903bd37dd89be0460844f64ffdce1bda7a7af67d6cf",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0084.png",
+      "bytes": 4389584,
+      "sha256": "6be9247f6f56eeb1456e24a13542fc932c0bd5136cf3511fb9c025ddaa9b0a71",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0085.png",
+      "bytes": 4388899,
+      "sha256": "e040c8dc889213d74cc41fa17a9ecadf487eee86d59e24ffc583eaf7e2c7c3cb",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0086.png",
+      "bytes": 4390053,
+      "sha256": "d1a4e6a2ba88a8016b36f3ca85c0d2fa82b389f7694460b282810d0440299da4",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0087.png",
+      "bytes": 4390694,
+      "sha256": "88560e5550a35903cc8f65a7a0c96228f14f9fba7867ebfcf537c3c3d7acf99a",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0088.png",
+      "bytes": 4387852,
+      "sha256": "aa53652d147539ab8a16e6da696b2a38507d7feb6f1783027177dd2133713a5f",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0089.png",
+      "bytes": 4388740,
+      "sha256": "64a6099f06cb0c6a1e70d3aed058f3963740a955b236e957ac37c7ae2dd2a680",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0090.png",
+      "bytes": 4388218,
+      "sha256": "68331e1080706d334d6eb5d432eb31b2959c4efaf49d83eb0e1604addee2e7f3",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0091.png",
+      "bytes": 4386870,
+      "sha256": "da8de1be6c71533a4e0129dd519b99336bba54f133f1092f31c578ad7c54375a",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0092.png",
+      "bytes": 4387286,
+      "sha256": "eb5d6b2c7a56d9873232931ee0df5a4eb0224f3959d5f570231990d2712823db",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0093.png",
+      "bytes": 4388587,
+      "sha256": "0952cf96ba15f921063f6d0d04d60d988f7cf41faa0c55c52ef51c9f9e5c5538",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0094.png",
+      "bytes": 4387406,
+      "sha256": "13381c64f2fdb11d92984c0e86c192ac6f2dda9aef093d990259d2587c2b4929",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0095.png",
+      "bytes": 4388397,
+      "sha256": "5e6b8d7c8f370b06bc246c9dceeda614d852fb7e3c36a12d13407af765a678cc",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0096.png",
+      "bytes": 4386552,
+      "sha256": "1b5a5b7ac697a5ef73c778a5e3c426bb9e70d62b689660ace1920a60344f6ee9",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0097.png",
+      "bytes": 4382580,
+      "sha256": "b8a8896835bc785b44c2909f5b451d4f8585de558b11773e30d3221f2ba584f2",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0098.png",
+      "bytes": 4381922,
+      "sha256": "43b47725f660f7aa04e3b5002f61f074c4a509d2855ce59d05b589c295d49b27",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0099.png",
+      "bytes": 4381354,
+      "sha256": "66737ed14b21381e781061b4ceb49f0764f0bc654f1f7667d11ae90d9c92d65d",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0100.png",
+      "bytes": 4378791,
+      "sha256": "be6fbb4b57ae626adf89644937c1a07dc1e1bebab61e984f7e4b781e6acbf15e",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0101.png",
+      "bytes": 4377583,
+      "sha256": "18bec9fed49772ef9b7192926e2037cf11c717733bc52769c855415a67eef82e",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0102.png",
+      "bytes": 4375869,
+      "sha256": "2b46bb88aa87ba129cf6de59b8ac1bc628e23e2da6abf8e5c913fcc262415515",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0103.png",
+      "bytes": 4372392,
+      "sha256": "ef6e45679bb2778bcee79af4d2d3113d8a5ae7141e5a1a86f4e1f96d4859989c",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0104.png",
+      "bytes": 4369908,
+      "sha256": "969371f02538034863638892c07bad6decb7d42b89735063ba3707ab37257d24",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0105.png",
+      "bytes": 4367240,
+      "sha256": "7d58f5fd80eb44d8306c5b0a09886f556efba45eb7033a6b47c1ed406c3d5894",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0106.png",
+      "bytes": 4366029,
+      "sha256": "9b60d087c26a195dc92bfb12709c199520ede5829d41122bfa4e274fd7695999",
+      "archive": "RATCHET-S02-F0064.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0107.png",
+      "bytes": 4365359,
+      "sha256": "bad5bc2306dbcdbd4bb52bdc1135a9495c202d5056f76914f49b4a191b22d054",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0108.png",
+      "bytes": 4360736,
+      "sha256": "d458f0ae7b33dff4290873352f6c509adca34d832f23841a3cda609c20152106",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0109.png",
+      "bytes": 4359587,
+      "sha256": "25f72a36d8ed76ed53fc644bba62f51646f910a24afd1c1e0fb95dcab4ed3c81",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0110.png",
+      "bytes": 4354311,
+      "sha256": "6f29bd324b606e7f5ba556b5640ecd394a69b3e156077a50ee4d2ce16e8daabf",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0111.png",
+      "bytes": 4353816,
+      "sha256": "2d2ef06260326f291ae09acf2a16db3959832ad9fb707eeac15d1d5033fd6db9",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0112.png",
+      "bytes": 4353782,
+      "sha256": "f0a6ea31531a0f769c1f8858d8a66e2f1395ca1a64eab16c6a9f5ab30f98de08",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0113.png",
+      "bytes": 4353467,
+      "sha256": "a5d17f30f9b70a132fad4441b8ad2effeb539a36c1e44ca1670e2eddb2214c32",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0114.png",
+      "bytes": 4349493,
+      "sha256": "bb627ea1c9e1f596e73e129b9d599d5a9a76dda7efe785e382747430c6bea5de",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0115.png",
+      "bytes": 4348985,
+      "sha256": "5c25aa610642c652980b818318f3f9600bca81b1161390933ce6c3f2a69ba064",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0116.png",
+      "bytes": 4347259,
+      "sha256": "cb25defc7cad907adcd4227a9d551f7fe21aa9676539b8216898652b1fac738e",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0117.png",
+      "bytes": 4343755,
+      "sha256": "02aaff20570bd1ce2b37be4428ed6dbd1c5eff222a42b47500e2fa830fad409e",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0118.png",
+      "bytes": 4340940,
+      "sha256": "24f2fc835e29813e0670b8392be87e930e5326b8f7b2e14d96c9db0ab15ab844",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0119.png",
+      "bytes": 4341616,
+      "sha256": "4721b0437412400fadcfd0b58cf23a7834779ed151ea7e5eb9804d2ed35a53d7",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0120.png",
+      "bytes": 4341543,
+      "sha256": "4357ba742a7ac30cbe2827273ce4b2fea61070aaaccb8c03ff9263c966d63310",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0121.png",
+      "bytes": 4342991,
+      "sha256": "778dc9442786be95fe9b988fb1095d708a92f70e93d5eef33a0a054e7f822fd7",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0122.png",
+      "bytes": 4341432,
+      "sha256": "b8954f1e197c1b0c059a3d8cbb7b8173a6bd653658cf11a7ede6021ced4807d8",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0123.png",
+      "bytes": 4344069,
+      "sha256": "21f9054562e62393d2a50766eafb9bc3a3c3d6786fe182af9e6a3ef5b2f72be0",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0124.png",
+      "bytes": 4341546,
+      "sha256": "5724404f76711d5a6c2bb6619736cdcdbf12e3b211980ee80ee9c0fff5d70abb",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0125.png",
+      "bytes": 4341537,
+      "sha256": "98d230ebd3521734cae8fcb9b3484b53cfd2a0139287a117b857bc0a1eb1e815",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0126.png",
+      "bytes": 4342735,
+      "sha256": "14d203c53ef1e1e03814600989aa21b0777a4633e688ac065911e0518743f957",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0127.png",
+      "bytes": 4343947,
+      "sha256": "f57374a0ee924e263b1122abdb50444b30d2e7f75d93e9cc8e5470a21ea23f39",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0128.png",
+      "bytes": 4350470,
+      "sha256": "65d4bd2a9bbd0de571c07f52eea97ce2b93b011c10fce8c4221105270de77b8f",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0129.png",
+      "bytes": 4352990,
+      "sha256": "751e0f7fc2c95eec5d41b6b7d676704a60688a5c4b8e75fa7993be3be40d7b7a",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0130.png",
+      "bytes": 4356226,
+      "sha256": "ad76c8b0f9cd857bef87874aa3c343e672f10f2df9e0777208cfc1410369ed1f",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0131.png",
+      "bytes": 4359030,
+      "sha256": "cff0069eb622ea692c263eb010ca637ec1c8e5b902e0c3bb0882c6ee5fbb3586",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0132.png",
+      "bytes": 4361385,
+      "sha256": "7fddd136cf538721039ae85289f423819f955d45c7b7adc9680eb1545dc16cb5",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0133.png",
+      "bytes": 4363005,
+      "sha256": "d1b501351e6f2b13de4a57eba03477f654047679ffed5711d74c42a7534bce5a",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0134.png",
+      "bytes": 4364026,
+      "sha256": "5776b1f1473f3c3c568f90f35325555c244c292b7f1da60e3ce522d030477dab",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0135.png",
+      "bytes": 4363384,
+      "sha256": "4d1886bada62037f9c6ed7d3a8d233bea06d2bf229c0f63bb8aacc757dee88d0",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0136.png",
+      "bytes": 4362186,
+      "sha256": "e602bf0771dfb38123412a84e52f505ef9f5d27aaa85fd881136b0f0bcda7199",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0137.png",
+      "bytes": 4358816,
+      "sha256": "3be403c1f06c83e840f2ac44867d583d8bc679cfb8a7b4cd3713cb3a96f649a5",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0138.png",
+      "bytes": 4358797,
+      "sha256": "ae62476db8c8f9d2cd3cd85eef38d110c754937a2635a3af1bf2287224bf1276",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0139.png",
+      "bytes": 4358009,
+      "sha256": "83e2409ad666c8d5f6dab454f678253de183aae7ee018e35655635285f831b40",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0140.png",
+      "bytes": 4358199,
+      "sha256": "ca78f9c5941e8868ee7c7aad327e8bd50fdc93467a2b6224362bf06c41394688",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0141.png",
+      "bytes": 4358448,
+      "sha256": "c47eb0f224b6204b71f952200f321665c474d091d1014e35389bfb379fc49d19",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0142.png",
+      "bytes": 4361853,
+      "sha256": "3238b3890bcdeb7d4e824de38f255d02edc31a0277af119b96fd7dc7ef2c5bf4",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0143.png",
+      "bytes": 4362194,
+      "sha256": "2525067f744caf1b5b9aadb25162826aa67041903b6d6e55530aa3f83308f225",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0144.png",
+      "bytes": 4360802,
+      "sha256": "cff765c5f8f9a8719a9097bcd4590ad1e5f570e4d9e354653e71690ab1061fb7",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0145.png",
+      "bytes": 4362505,
+      "sha256": "6a6890aa42baceaf33573fc80765bff2808b1a832d81c1dc95bc562fa0818366",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0146.png",
+      "bytes": 4364086,
+      "sha256": "a63cade787d10f358af374a30d08dbec56f427cdb7000915af13331153ec38dc",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0147.png",
+      "bytes": 4362616,
+      "sha256": "480f4eac7b0b6b81037f52210bb5c6615fd7814dcab906c1c7367380cd405e32",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0148.png",
+      "bytes": 4364012,
+      "sha256": "407644a604f3e1f1ee43a54fd1cb32a5ce4f039f45af44c7659a7aa393405ab5",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0149.png",
+      "bytes": 4363345,
+      "sha256": "280f74bc5dea1f86b3cf028ea6f65f53b8e5ba8a30b115add4a4fbc851a2438e",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0150.png",
+      "bytes": 4366276,
+      "sha256": "41689ba5e12312101a7252324b9643db14aa6ed8a6cdb7146633c92c1a59c942",
+      "archive": "RATCHET-S02-F0107.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0151.png",
+      "bytes": 4366269,
+      "sha256": "3608e7672b09146e0fd3ba7c68b5b31b95423b046340d2634fd402f72f993768",
+      "archive": "RATCHET-S02-F0151.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0152.png",
+      "bytes": 4371337,
+      "sha256": "458383f604d0b792881203f87430d89bd6484fafda08ef9ce451b30f304f70a5",
+      "archive": "RATCHET-S02-F0151.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0153.png",
+      "bytes": 4371208,
+      "sha256": "9146cd1b959f0b54b986b7d4443ed2907fb9161f0b124a58e6d1da692db9ac17",
+      "archive": "RATCHET-S02-F0151.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0154.png",
+      "bytes": 4373394,
+      "sha256": "0a8161b6c780b205c01384f2f17f2bf7abeb889429d3b818ba5598cb4b283165",
+      "archive": "RATCHET-S02-F0151.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0155.png",
+      "bytes": 4373859,
+      "sha256": "b420a15756d9aeb6921b1ca8f3ec142212d8cffb05d294236bb20abda569cfaa",
+      "archive": "RATCHET-S02-F0151.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0156.png",
+      "bytes": 4372097,
+      "sha256": "4c2047054c4a7ad995b387d9ae9e0a55fe627b5cf50e35df58cca4b03effb2d9",
+      "archive": "RATCHET-S02-F0151.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0157.png",
+      "bytes": 4372474,
+      "sha256": "2ce9963dd45e3af0a290c7449ae986ab7b3000ab7ceb5101f5ed8e9c7805353f",
+      "archive": "RATCHET-S02-F0151.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0158.png",
+      "bytes": 4372322,
+      "sha256": "a84a899ee98a09454785b8b20472a075f44ff2a1d42ef8eeed9755ebaaa34353",
+      "archive": "RATCHET-S02-F0151.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0159.png",
+      "bytes": 4376159,
+      "sha256": "549520d1611c1332e93a36abc6dc89c2e413a2c04e99be23397ba221911d7bfe",
+      "archive": "RATCHET-S02-F0151.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0160.png",
+      "bytes": 4377778,
+      "sha256": "39d0a931c42c3d9323483b6e90197841b96fe19b46115099a6ff556ae5a26856",
+      "archive": "RATCHET-S02-F0151.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0161.png",
+      "bytes": 4377385,
+      "sha256": "7831593f186230fe6cb455477a74ab3f614eca43111cba6f72069704a79b3693",
+      "archive": "RATCHET-S02-F0151.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0162.png",
+      "bytes": 4376050,
+      "sha256": "52e4f3479518ce8fb3f6cbc5f0e99db87263b6952c33af349497874d0853cfbe",
+      "archive": "RATCHET-S02-F0151.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0163.png",
+      "bytes": 4375384,
+      "sha256": "0cfdecbf7b224357dc8f33c16b9c99d35e62e958e2b041d96929a76ee8df739b",
+      "archive": "RATCHET-S02-F0151.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0164.png",
+      "bytes": 4376629,
+      "sha256": "fce2fce1ab087db6a2190a70733f7c15e91c06cdd49856de71e075e5be042e4c",
+      "archive": "RATCHET-S02-F0151.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0165.png",
+      "bytes": 4377073,
+      "sha256": "0baa0fa25d5f337f1a0c010ca8ee4778160a0d4de57767abc6c736306682406a",
+      "archive": "RATCHET-S02-F0151.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0166.png",
+      "bytes": 4382875,
+      "sha256": "ed09221ceeb4b0bde4b9ae5cf2915d6310685571781c49d3596d4a1b58750123",
+      "archive": "RATCHET-S02-F0151.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S02/S02_0167.png",
+      "bytes": 4382377,
+      "sha256": "ec9812ab6633e7dda6b767653cb69e6628d4106ffaed40a600768b736ce4c4c0",
+      "archive": "RATCHET-S02-F0151.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0168.png",
+      "bytes": 4222213,
+      "sha256": "fdb114febc1a521a3cec16dba63c2accabec4e02363c397ee790ecb0c9c44a2f",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0169.png",
+      "bytes": 4226548,
+      "sha256": "47f4cd7816c7326d5811b15ca91c6aebbcb2aebd1b66b2a62bcc0a993a7b1487",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0170.png",
+      "bytes": 4227894,
+      "sha256": "fd04deb57fb0060d9e76726a0fc01d6c14f9ba2d66b492b31bda0efd6aa7f2ac",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0171.png",
+      "bytes": 4230907,
+      "sha256": "79c2d4d1cd761336906f00754c07205f7502a5c20bd0c7d8d7f12b89006e4ea7",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0172.png",
+      "bytes": 4233214,
+      "sha256": "c629185cd73bb4446e57531640b40daea927899901bd7ea66e711999b673ad3e",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0173.png",
+      "bytes": 4235240,
+      "sha256": "9b6ee8b3395e46d8f8b89fa7000fd500c497b68dc7edb803f97f607cdf165930",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0174.png",
+      "bytes": 4240121,
+      "sha256": "64e6defc89e347957fcfd57d20442da391d9bb8b2d278c550f2c7b431d4d444c",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0175.png",
+      "bytes": 4243161,
+      "sha256": "49c00e8abec70a0ff68c9f32184497280db7f286cfa4e619c76cc5ba16dedb55",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0176.png",
+      "bytes": 4246284,
+      "sha256": "54014e22e4bc96e17e94c49eff4a1689f2c34e8d122857c2cd97d9d27da0adca",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0177.png",
+      "bytes": 4246460,
+      "sha256": "08726e6a0658c5c28ecbd72814fe7e3c27d0e385694a0529a14a4c4672c40a93",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0178.png",
+      "bytes": 4249371,
+      "sha256": "93a0940d1e4d2c920343a3f012cc2d9aab4c984e20e63145f4031900fb1fbf27",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0179.png",
+      "bytes": 4250766,
+      "sha256": "8d6c3076a9125786a7a90de7748fc3b621657a291739085cce7eceff121f48a0",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0180.png",
+      "bytes": 4254727,
+      "sha256": "6f4098cbc04ab9cb51dda6182c373180c57bd67f4e1a6dffe6452fd66f34d79c",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0181.png",
+      "bytes": 4256850,
+      "sha256": "67324ec30c13afce61e19b722b9d70fdf0470e2d8226a76ddc90d002d4d3f869",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0182.png",
+      "bytes": 4260934,
+      "sha256": "68651c12d3b7c4bf9d4f4e0fb4f808448d0b5846922619e1df5c9db5801ee713",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0183.png",
+      "bytes": 4267521,
+      "sha256": "81e68d820e6d6ada762cf5ac9f7e64f63991e24a5c665a21155bccbf57978ebd",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0184.png",
+      "bytes": 4272237,
+      "sha256": "b7c72a72556aa3f5fe4ebff383a4da0b9117b64e4e07fbdf0a037300561a32ba",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0185.png",
+      "bytes": 4279027,
+      "sha256": "750e5f74c818f155e04e32a59bc5f72bfd6539ca85ad985dcaba75f4eb08eb68",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0186.png",
+      "bytes": 4285630,
+      "sha256": "9ef859c65d76641ff7e3dc0558f6ad30fb8ca8154be18213ff570c61bcf143be",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0187.png",
+      "bytes": 4291905,
+      "sha256": "6258967632ececabeb3ef552698ee9123802205c0dad7dba9503c2797b330a6f",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0188.png",
+      "bytes": 4296577,
+      "sha256": "afd28d4af6a402d2072f657f8c22ebc6a680be4454971c10cc4829462ec782e4",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0189.png",
+      "bytes": 4300458,
+      "sha256": "e9af3696090f0a4d72b40fce442052e22175d0d68cc148cc42c8e71b75d981fc",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0190.png",
+      "bytes": 4307369,
+      "sha256": "f35c0657ccbf833cd3915e956d996b0be4803665653063e2cdf54813b7804611",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0191.png",
+      "bytes": 4310649,
+      "sha256": "c6e2c3746f52d7abcbf15cb1b48a379b9e33f5f70e188a7eee349b65779e1f33",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0192.png",
+      "bytes": 4312292,
+      "sha256": "eadb44d9f9b387584fcce28d0a76072a65cc19775abf344bb00b77e1a7df067e",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0193.png",
+      "bytes": 4315000,
+      "sha256": "ea03730704ff57a9943c6a4276a76969d7d45515b72aa42696094b8e70b7ae17",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0194.png",
+      "bytes": 4318032,
+      "sha256": "840982f2376d9a33120376bba4b6fccc66e7fa5cb762d138d8c746075fc7a418",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0195.png",
+      "bytes": 4320625,
+      "sha256": "e3564b198b58ba06603a876ff5496fb43b0fe94aa74fb689514d5f8d554c3578",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0196.png",
+      "bytes": 4324133,
+      "sha256": "ebe90a84daa7d56bddc81230d8faf8a5ebe1913c39aaacf412305249e2b63013",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0197.png",
+      "bytes": 4329753,
+      "sha256": "323cb0a1d289d923567e4d6d6e4bc6974c0da44344906d7e87a36ea1eb5000c0",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0198.png",
+      "bytes": 4335317,
+      "sha256": "07ea7b0c9cc5f17a859a96c304d16fb60b9485f387ccf06a73018c5be5067fe4",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0199.png",
+      "bytes": 4339975,
+      "sha256": "2264de5bd9f7682bfcb7783db82c961fe1bf89bda4b4a8cc0e67effebba05efe",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0200.png",
+      "bytes": 4345640,
+      "sha256": "8e19ff2ce88f1902ad4f55941c837c95c0c2bd720c78e0a5f3cbdb11e1ae5469",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0201.png",
+      "bytes": 4343990,
+      "sha256": "30a1b5d4975c6a15baa35edc204eaf0f1d9a18c755b2bdc57f2732c9c0d9fd69",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0202.png",
+      "bytes": 4346775,
+      "sha256": "e862d35d097c65f816a9f476354101b44af21c8b3629e5834c46d4cb9f8e7567",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0203.png",
+      "bytes": 4350409,
+      "sha256": "06e9ad1d81a9be116d0e52d6bdfb837847243de4b76ae4c0e346d77a779b45f0",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0204.png",
+      "bytes": 4348282,
+      "sha256": "521413766291dec6d67647f8939c1231284fed08702f885b432c2613c85c612b",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0205.png",
+      "bytes": 4353940,
+      "sha256": "c0ab66efc3b9aacb1ba261c6d6d2e438c4ee2d9658dcefc92e4d216f4d3be19e",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S03/S03_0206.png",
+      "bytes": 4353123,
+      "sha256": "be9e267546e848b0eb5be5608cce221aaf11a755e4c7a5e277935a5b57707516",
+      "archive": "RATCHET-S03-F0168.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S04/S04_0207.png",
+      "bytes": 4278815,
+      "sha256": "41e0c46ecd062e15b4aca0bbd35b92a2fc0a19498e5a8d647bc2084c33a2b80e",
+      "archive": "RATCHET-S04-F0207.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S04/S04_0208.png",
+      "bytes": 4284676,
+      "sha256": "c7cca9516dce080229ef702ab09101923567137a05b45211dd016f0a69b6ea07",
+      "archive": "RATCHET-S04-F0207.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S04/S04_0209.png",
+      "bytes": 4288066,
+      "sha256": "c862af96f96cdcbf932b5eb58d5316576cde6711071375222a3b9e0547efbc61",
+      "archive": "RATCHET-S04-F0207.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S04/S04_0210.png",
+      "bytes": 4290855,
+      "sha256": "8b70c3ef3de2e34b48762e27a80653a5b8021ad3ccb47fc91b10e06510ba5df3",
+      "archive": "RATCHET-S04-F0207.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S04/S04_0211.png",
+      "bytes": 4295597,
+      "sha256": "311d899bf61b59f61721f4a02eb00f7fb2dad1dbe324caca904875a53ed1da14",
+      "archive": "RATCHET-S04-F0207.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S04/S04_0212.png",
+      "bytes": 4299353,
+      "sha256": "7a8b951cef7b00b22b42939d761f58ad1d77bbf0b922a048d16fe1eb92bacb31",
+      "archive": "RATCHET-S04-F0207.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S04/S04_0213.png",
+      "bytes": 4300974,
+      "sha256": "cce51a07c1990381f0ff153472e4ccb8908bc7f514f3cb3e775a7871c6a835ef",
+      "archive": "RATCHET-S04-F0207.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S04/S04_0214.png",
+      "bytes": 4305819,
+      "sha256": "94a5a4b0f94d95f2fedd4df3ca2fab8a283401081b86733a5a82d605e6b6b0da",
+      "archive": "RATCHET-S04-F0207.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S04/S04_0215.png",
+      "bytes": 4313046,
+      "sha256": "1537c46763b54670469247cc5a74569cd57b96fddb1855f97c037e876508ac1a",
+      "archive": "RATCHET-S04-F0207.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S04/S04_0216.png",
+      "bytes": 4320699,
+      "sha256": "8746aace53e4156a5f789eb75140734daa7a7376f83e56ed572a466b8cc5b844",
+      "archive": "RATCHET-S04-F0207.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S04/S04_0217.png",
+      "bytes": 4330110,
+      "sha256": "50a3bf343e2dd950833436c89b20e918330e9c37d648cd4d38894d4163b17224",
+      "archive": "RATCHET-S04-F0207.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S04/S04_0218.png",
+      "bytes": 4337110,
+      "sha256": "a23ed5d4082974186e97b19d48b67f83e3ac63d1819151647a103e458ca7bca9",
+      "archive": "RATCHET-S04-F0207.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S04/S04_0219.png",
+      "bytes": 4344884,
+      "sha256": "209acf7920d56112f47a7f9562e801950fea77a98dd825b6911cc5bdf428c25e",
+      "archive": "RATCHET-S04-F0207.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S04/S04_0220.png",
+      "bytes": 4353741,
+      "sha256": "ff4e21fed924a3865344c74ced471257d0d5a060747aca3c515f6aeaa439db99",
+      "archive": "RATCHET-S04-F0207.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S04/S04_0221.png",
+      "bytes": 4361803,
+      "sha256": "62b68eae71a756f4f40d206e031ae34b39642a77fc76a030f8fd7f0be439247e",
+      "archive": "RATCHET-S04-F0207.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S04/S04_0222.png",
+      "bytes": 4372136,
+      "sha256": "5d189c051239cc43f596e66cc9ab791913aa451ed68b334ffcd78f7b451b4769",
+      "archive": "RATCHET-S04-F0207.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S04/S04_0223.png",
+      "bytes": 4380645,
+      "sha256": "70a038607c1ce61b11967fe7966e8d133933810e2be6737b01bf46735719bd14",
+      "archive": "RATCHET-S04-F0207.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S04/S04_0224.png",
+      "bytes": 4385419,
+      "sha256": "c3a570799ed0a0e2b9f194fa30f74fa3b1827a9cc21726ba15b41c97580a6dfe",
+      "archive": "RATCHET-S04-F0207.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0225.png",
+      "bytes": 4357339,
+      "sha256": "d3509a8351ac3d17402547742955ab11b1f44c703370c4f7a4b282761fa5f26d",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0226.png",
+      "bytes": 4354325,
+      "sha256": "5e39c2255699ce3c9a208a486dd8e5694a2d162d44ef74d915cb86bf3ebc871d",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0227.png",
+      "bytes": 4356279,
+      "sha256": "2c4a53cd4ec0ea26c7ebc9f7999c7ddc278a23337e62274400e1fe9bed3c49d9",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0228.png",
+      "bytes": 4352890,
+      "sha256": "3075d1b0b45e16181cf115dac2272f69bea216bd5958e3382ffc57ac1a05247b",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0229.png",
+      "bytes": 4352337,
+      "sha256": "06c0374cabfe28476700ec1afde646d3810a034fb9411b5313bf5da43545f8a0",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0230.png",
+      "bytes": 4355184,
+      "sha256": "9f2e388525b4890e508e77673e423c6a858f1b50e43f127e433cfa1d86d23327",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0231.png",
+      "bytes": 4354447,
+      "sha256": "78653ea00938a43b1e7ec972bce347b0a91f8c5431ce2cbbe79818ce6ebcd2aa",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0232.png",
+      "bytes": 4358782,
+      "sha256": "1588e5f59feed5b134c4727c2386a947820e2232e849ec696e8c3c9980cc4def",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0233.png",
+      "bytes": 4359644,
+      "sha256": "05334c4c30b0c88b0289c3c48411109ae48bdf5c30888af0b75c89f380ad03c1",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0234.png",
+      "bytes": 4361867,
+      "sha256": "3cc114de616e087aa1fb6461c977bb7efe829a343602454acda48facca29cb7a",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0235.png",
+      "bytes": 4360257,
+      "sha256": "299d7ac2ce237abc5160f757d7c56998ce0fb0c77cf70d18268319768e01ff99",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0236.png",
+      "bytes": 4358946,
+      "sha256": "10959b2924f5b7741eabf88e51942924e02eaff5de2d972e33e0440de63c1c6f",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0237.png",
+      "bytes": 4359213,
+      "sha256": "1be2aea9db6ae66f58d87f2914cde3679ac4906e7256f7791e0c0ce2d049bf87",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0238.png",
+      "bytes": 4359755,
+      "sha256": "67d734ee0ef2c66576c368a127f96982d2e4166fb8ec12b6bdd9800d411daff9",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0239.png",
+      "bytes": 4360576,
+      "sha256": "5aba381f6dca2faea4b5e8512075a1f35255e315c19a3190ac8894b2cb2a563b",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0240.png",
+      "bytes": 4360935,
+      "sha256": "756a0380331dba53e9d6eb68364e8427900bdc0b0ff652665a5d8175853f0d92",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0241.png",
+      "bytes": 4362181,
+      "sha256": "c8a0193c100ec6528452acf7b503be8dc9cd24c259ee338a48e194eca7025647",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0242.png",
+      "bytes": 4361118,
+      "sha256": "ed06a985f3ea56be84708bbbbd14f48525adcfc176556ce530d4886e0e4339f7",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0243.png",
+      "bytes": 4361932,
+      "sha256": "74d5b36c28239e99e8134f7a31e507e54843b0c6619348d3a2cc3305d2be4844",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0244.png",
+      "bytes": 4365425,
+      "sha256": "ac9bf563ffa2b5b3e8da936a2bcd963ef516e6f9b1a0525c2e013de63600c94a",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0245.png",
+      "bytes": 4364153,
+      "sha256": "945eea8c219febee98927f80b5e430930047f1dcf01983b633870b0eb511dcc5",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0246.png",
+      "bytes": 4366034,
+      "sha256": "ad3e15f6e1cfcb4ffc75f6da5240bfec02cfda5db5167b853a43d09660eb01e6",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0247.png",
+      "bytes": 4369009,
+      "sha256": "e3692ae1638bfe2743a8be7341b4dd1865a69eee175d55e96d79e6d50721a8ec",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0248.png",
+      "bytes": 4370545,
+      "sha256": "afa9cd78212bbb3f8eaba74e70bdc500333053dd642f77f25faf2d08c9a86047",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0249.png",
+      "bytes": 4369531,
+      "sha256": "f7fd54930ffe734b97c0563f417ca4d153132734ed9f4317de74273ff85e53be",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0250.png",
+      "bytes": 4374208,
+      "sha256": "c6efedaaac70d2273faffe44b63394670ae2f5b2dc2b49a47d65e9e96edd17e4",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0251.png",
+      "bytes": 4375533,
+      "sha256": "e259c67da7a3e3e816c7a9be6b29b65437a97da9c4c96fd73bf63e4b577e08ca",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0252.png",
+      "bytes": 4378265,
+      "sha256": "85140825b89599b081aa7ebba44f4fda1fe64e3c623409667b0c88198db4d0a9",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0253.png",
+      "bytes": 4381896,
+      "sha256": "a460bf19aca1ac905e52b1dd156d5d975c08c5a8db43467f879e5c49bd427a36",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0254.png",
+      "bytes": 4386840,
+      "sha256": "c17a70f350511e04bb6be6ab17bf28f6591c3d85782041c933c36e1e9699552e",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0255.png",
+      "bytes": 4388787,
+      "sha256": "b31a2211741e99ac155608cd48431151353b1f827daa8752e5916f4242e8c2a9",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0256.png",
+      "bytes": 4389797,
+      "sha256": "9503dc2752e9158fd81a779431ff1bdabdd97b57507280f564210ec449184ee4",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0257.png",
+      "bytes": 4390596,
+      "sha256": "c032eed35a914937deb72806d6c0fd5b991175899a92dc11baab4409c720d35c",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0258.png",
+      "bytes": 4392954,
+      "sha256": "c756572181aa2a178df4e8353b4a12b67018144f60416aec51a9e856c01fa2ce",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0259.png",
+      "bytes": 4395324,
+      "sha256": "28653eccae2f6b63cdc544e05d7637966cb04746620501d41db420b2ebcd48c8",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0260.png",
+      "bytes": 4400017,
+      "sha256": "ab55d17df07957cda101bd53880d137eee7d2393b0ba39d1090ce999f3e04cd6",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0261.png",
+      "bytes": 4402125,
+      "sha256": "6bdfcf3e2fe74185dc17c689b61331ca3c9a1a682eff78d6ba12c05982c2f1db",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0262.png",
+      "bytes": 4401417,
+      "sha256": "006764f8c809a8be8f16cc8bacf364d4ad55f02bd082a653fb772a96616eb434",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0263.png",
+      "bytes": 4401379,
+      "sha256": "95430b6c20e4b86823156fae3cae5360044ffc926a829bff413a81325ad207fb",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0264.png",
+      "bytes": 4403848,
+      "sha256": "20a8f73b5d30a764a2fd00be59df1859359cde1a86d224ca2265f0aaf61d97f2",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0265.png",
+      "bytes": 4403055,
+      "sha256": "918f22e2ae1e58452c098facbc8bf93015685df1b96da7e9cd5cc5cab635147c",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0266.png",
+      "bytes": 4403112,
+      "sha256": "1698f3bc346c373ac00ef7d5e136ab971243c2c4c0e22c545614ad75cab97000",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0267.png",
+      "bytes": 4402882,
+      "sha256": "8964e128d2d9aea344df47df10c1e0e6c0a3eaec8673b08dd6e39ddf6a947448",
+      "archive": "RATCHET-S05-F0225.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0268.png",
+      "bytes": 4402499,
+      "sha256": "1d9228c39da9638a79ceee22b28a6d1f6ca4bae74315c8b42a5ab78df0f4254b",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0269.png",
+      "bytes": 4398778,
+      "sha256": "c73ee444fd96d8fc255710db26ba783cd688f97234816bfc29b9096539bb63bc",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0270.png",
+      "bytes": 4394664,
+      "sha256": "036e2db1d7d98efef505b16017a968a8ae8407764b91a3f8b77187683c2b1f92",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0271.png",
+      "bytes": 4391486,
+      "sha256": "6766ac99f8f5af822a6e91b1c61bda1797a6a3513271834598becfe19fcda9ee",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0272.png",
+      "bytes": 4390939,
+      "sha256": "b4e024967510fc5966d2802d955e440d68a3859696551db12c4db7558e438fc5",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0273.png",
+      "bytes": 4387398,
+      "sha256": "bad146800a20a2048302131d632d6f7fbeea20b8214227f455094622e4e523c1",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0274.png",
+      "bytes": 4385968,
+      "sha256": "fa610917f401d2d6ad806d172125cf6eae4c56e4968095cb17799a68a54ac766",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0275.png",
+      "bytes": 4386297,
+      "sha256": "cdef8a96de5a024c728ac61388d01ee8ce813b2ee1750879d9f91479c5dfc68f",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0276.png",
+      "bytes": 4386072,
+      "sha256": "0ab9637b750195297f72212a32eb8a9fe54a1aeac24e4a914239e242a9ee1a9d",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0277.png",
+      "bytes": 4387823,
+      "sha256": "b6e79d455e3bb93ed5ba352d2e18f597ff4d1886aee7612b71abfb836450451d",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0278.png",
+      "bytes": 4384633,
+      "sha256": "44f26803bb645382e2bf7a5b77ef1bfe5f29f7a8b606ee24d47bd73daee9f22e",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0279.png",
+      "bytes": 4381496,
+      "sha256": "f1549e4d30674d888835df612fd06df131c7b3cccad9f4e2ac4d1b76ffdf4058",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0280.png",
+      "bytes": 4384774,
+      "sha256": "8af315da6251227495bd2ca2eb83a94499f2c00a5adb8c50125b22c1f66b8949",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0281.png",
+      "bytes": 4383949,
+      "sha256": "3be8a096366b501dbf64efea11b1360bd5bfd6ab219fb0167e9b7f76366a8499",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0282.png",
+      "bytes": 4381915,
+      "sha256": "aaf06b680c40970869e359d9001e59ce2b3e1d59484db9b78c333bf335ca4f23",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0283.png",
+      "bytes": 4383422,
+      "sha256": "dab1e9b518b662e23a45fdc6010b24be555d15e4b8d608a0be2731f4b0f821d1",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0284.png",
+      "bytes": 4385123,
+      "sha256": "e7a2c3baaaeaccc1c9161146d3dd962f4c2fd7abf0f135a242b3309070ebac33",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0285.png",
+      "bytes": 4386290,
+      "sha256": "8aada02b5448518c5677b74105b2f1e595385af8e90b4e826c53a5369a0839b3",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0286.png",
+      "bytes": 4388364,
+      "sha256": "e8d21e1edf2fe9c00399a881e81532e035db24dfefc37fbfeb1aed195a92f117",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0287.png",
+      "bytes": 4392056,
+      "sha256": "6ce540c73343d88855623337f503819528a58c62bd1db4dd752dd8c6b981208e",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0288.png",
+      "bytes": 4394179,
+      "sha256": "8359ce8faef6447ff53b3128f58f5555e4bef8866c1388da97becd120beb9778",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0289.png",
+      "bytes": 4393818,
+      "sha256": "14180796ad94674ff1c17b4edc4a16046c6bfe05c11f3b4ab16cafad7b46cbd9",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0290.png",
+      "bytes": 4397763,
+      "sha256": "01f68b09da48fea79ea9a2c5593f8e993d17826c73a8fb107525f81388d4eaad",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0291.png",
+      "bytes": 4401024,
+      "sha256": "44e0e763c9c53e799de69155200b59a598acea86faacc44b34aa0116c144ae79",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0292.png",
+      "bytes": 4402425,
+      "sha256": "9813b61fb2ba9adf564b8d522e4239ff7ba5c7c590e1e58cabdd6b630ed59138",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0293.png",
+      "bytes": 4406813,
+      "sha256": "e02afde7f64c92accd69670f8729b4201c0315fbf582c16bc6d0fa3c226c43df",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0294.png",
+      "bytes": 4408422,
+      "sha256": "f92cfc0623993158a52c348a64034438b0e320b8f62403fd3aaf73a95ca8bec1",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0295.png",
+      "bytes": 4412643,
+      "sha256": "df6392ced431629026e6eac0eb26da8c9589b9e0e21dc2aae2a7af503a994c5c",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0296.png",
+      "bytes": 4409667,
+      "sha256": "8e1ae127196e49e34a173c0ceb06598af8de8a015e32eb57bb07949fb64cc8a2",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0297.png",
+      "bytes": 4412618,
+      "sha256": "f32e1f89c8d76d845f9c26ebcd56104ba3dda84e741e82c4a5a6bcf73178bb16",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0298.png",
+      "bytes": 4411771,
+      "sha256": "0c8a0d94210d71311287cb37102ee0217661ab5f105a42423bb032e637028ae0",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0299.png",
+      "bytes": 4416049,
+      "sha256": "07647318435dbc0d1cd1083ce5cdcce41f62ae05b641390c7feac2bb3fc21812",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0300.png",
+      "bytes": 4414286,
+      "sha256": "87ff4e2e8a70bec545afe95484237ceb151e75f111e295e421815aa5729efa86",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0301.png",
+      "bytes": 4413953,
+      "sha256": "a7886e0e36ce922b190a769a7b205942136f5b9a58cf37d753e24d98d4976994",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0302.png",
+      "bytes": 4414143,
+      "sha256": "8036e3be404c41915ce874efb2bf38232418b413cde7abaa9bd7d83f36b7e17e",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0303.png",
+      "bytes": 4410114,
+      "sha256": "d59893cddf22a88d1ed8c3f39a60f391b71a6bef66b26029469d030fa45cea03",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0304.png",
+      "bytes": 4411338,
+      "sha256": "e589bf5f5a62395646a5ccad57d11eefce5e41d4c8f399a597c87589ddc926e9",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0305.png",
+      "bytes": 4413064,
+      "sha256": "f8a993b6f4887c85c72c835db57dfb7134424f0084168afc92fb50fc6071c959",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0306.png",
+      "bytes": 4417736,
+      "sha256": "57ae0d8da676bff39cdddfd53c21867c95fa6acca90d0f664f9ae53a4e5a1c67",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0307.png",
+      "bytes": 4417725,
+      "sha256": "c79ba2b3aeca66a1acf4be0353d5b79714d3c15c32ac46159c78d1534bb10bdf",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0308.png",
+      "bytes": 4421877,
+      "sha256": "fe954ba3485743fe61bfb6efb1e7e296f30466358cf72266e3128eb4702e8cbd",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0309.png",
+      "bytes": 4424770,
+      "sha256": "da7429f5e2e45338860ad75f9d6a240a833ce32870d6f50cfd3c421cdf62d45b",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0310.png",
+      "bytes": 4426840,
+      "sha256": "baa23eefcb17ff1170c17e73a42e2e4fa2ebfaa871f55e8d1c1a8a660ba150ac",
+      "archive": "RATCHET-S05-F0268.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0311.png",
+      "bytes": 4429355,
+      "sha256": "53c56065b583fd110e3c601e479bb7aff427e47f20fd91d62007429cc0833b63",
+      "archive": "RATCHET-S05-F0311.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0312.png",
+      "bytes": 4432396,
+      "sha256": "6d14902cc9e54b7e6ccbdd80a155505d05542289f81e36ee9fcd582e028f57e4",
+      "archive": "RATCHET-S05-F0311.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0313.png",
+      "bytes": 4437147,
+      "sha256": "0baf4616b4c612052986b1fbd1d47009fca3a1928f2b38d5169632da4a4fb5c6",
+      "archive": "RATCHET-S05-F0311.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0314.png",
+      "bytes": 4437687,
+      "sha256": "a1e77c78445c0b0105c2690a9a8260ecdb976aa1c622ca1b20fbd4ed5f3565d0",
+      "archive": "RATCHET-S05-F0311.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0315.png",
+      "bytes": 4442115,
+      "sha256": "c0a3b0112fd863b0a238b0f5f40717fd7065cd25d06b19ecb0b88c6b7e3550c9",
+      "archive": "RATCHET-S05-F0311.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0316.png",
+      "bytes": 4443589,
+      "sha256": "29680cd1605a31661b40167b13dc9ec69005badea8cc67c1011d7b9741552db5",
+      "archive": "RATCHET-S05-F0311.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0317.png",
+      "bytes": 4442497,
+      "sha256": "9759bed651b9b54767bf7d58c5bb76c9d78a216478ec72f63ab4e79b2a8cbad8",
+      "archive": "RATCHET-S05-F0311.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0318.png",
+      "bytes": 4447109,
+      "sha256": "a997012a16f314f639c580fdc5551258e68b15bc9e29eaab3bd89f391c71408e",
+      "archive": "RATCHET-S05-F0311.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0319.png",
+      "bytes": 4448099,
+      "sha256": "7cd3f41cb95a5cf50bdfe71e72acc974e6342d442773d46d4bb0faab83095cfb",
+      "archive": "RATCHET-S05-F0311.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0320.png",
+      "bytes": 4452853,
+      "sha256": "f65944c68e6c7f25c2be427203d98d73dcd386fe613652c53b0bbc976e69a7ab",
+      "archive": "RATCHET-S05-F0311.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0321.png",
+      "bytes": 4455284,
+      "sha256": "0d887f9e30c08396455453646bfb85b2df88de0044d346b12275a1098fcc5e0c",
+      "archive": "RATCHET-S05-F0311.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0322.png",
+      "bytes": 4453848,
+      "sha256": "6d884e47bb9262b32f1dfbf6244c7d3ac37552ab4b1531bc01013ddc5490812d",
+      "archive": "RATCHET-S05-F0311.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0323.png",
+      "bytes": 4456169,
+      "sha256": "e8c2598871d87dabdf04731c1da5ca092abb953214234d4a2251979c4d082f69",
+      "archive": "RATCHET-S05-F0311.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0324.png",
+      "bytes": 4458202,
+      "sha256": "e57a41fafc30e177aea9baec39a5c929f9dc8ea3b61ac62581e24fb7388e5b55",
+      "archive": "RATCHET-S05-F0311.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0325.png",
+      "bytes": 4458126,
+      "sha256": "8501cb6213008c4d98a5c8f1d06a893a4877222a686c18f6f4375fda97f7659d",
+      "archive": "RATCHET-S05-F0311.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0326.png",
+      "bytes": 4459759,
+      "sha256": "f348f52fdbf2330faa538e144b90f3d5b945324fb4290eda5387b96bffbf43f3",
+      "archive": "RATCHET-S05-F0311.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0327.png",
+      "bytes": 4462233,
+      "sha256": "8933fb5769f0caa1291bb847facf16e63a594623dfc3111aafb16ae9a4353845",
+      "archive": "RATCHET-S05-F0311.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0328.png",
+      "bytes": 4461463,
+      "sha256": "d9451724c52c55c4ff89cb27fa32c4367e80fca7bc956be00c651928772e93e7",
+      "archive": "RATCHET-S05-F0311.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0329.png",
+      "bytes": 4460427,
+      "sha256": "c3d7ef1e90981b2b4a648d18869015e7b9a32b6bfc297e974cf3868a4dfe44ab",
+      "archive": "RATCHET-S05-F0311.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0330.png",
+      "bytes": 4462024,
+      "sha256": "e23b2acedb5ee24f047d243dd127201fc5088743ea8d57d225231ad389442472",
+      "archive": "RATCHET-S05-F0311.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0331.png",
+      "bytes": 4464320,
+      "sha256": "cc85a39c5232d151a673ec5ffab263828512c4e01a5a939bf9ad48a5aa438ecd",
+      "archive": "RATCHET-S05-F0311.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0332.png",
+      "bytes": 4464546,
+      "sha256": "bf6a477660b978fc13a4c061e09f20bcf8cc27f7400689f5938c633da48be710",
+      "archive": "RATCHET-S05-F0311.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0333.png",
+      "bytes": 4464909,
+      "sha256": "187ce51b08d7d6bb166f7dea346f37128a2f5d416c333b1e8ad542a2680aae7b",
+      "archive": "RATCHET-S05-F0311.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0334.png",
+      "bytes": 4466860,
+      "sha256": "43b7cfddbdab8fdf099cdf9080fa73df39038a2fcca3a53b39c2d7c414920484",
+      "archive": "RATCHET-S05-F0311.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0335.png",
+      "bytes": 4466893,
+      "sha256": "a80dd79f7c13276aa6c91faf9c0438487d6ee1e17f583883f4086cc6ed2f7fae",
+      "archive": "RATCHET-S05-F0311.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S05/S05_0336.png",
+      "bytes": 4470014,
+      "sha256": "b7acef68bb2b7f8b53cac8109f0488c63c344a3a327b9f7fd3ca501796828893",
+      "archive": "RATCHET-S05-F0311.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0337.png",
+      "bytes": 4177692,
+      "sha256": "1871cd700ad999c3a4957c84eeebce268e7b2feb29d9d1b9d559d0a6b85a5ecf",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0338.png",
+      "bytes": 4172044,
+      "sha256": "2a357eb7254bae44347efc173f6fdc055e55ebc55035371a016ba36d9498ff7d",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0339.png",
+      "bytes": 4170297,
+      "sha256": "8ad9be4d1eae557153416f0f5db15f81162f1372e8bbc33a393221e5f02ab691",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0340.png",
+      "bytes": 4168630,
+      "sha256": "e48d8c70dc0dd73fe8255401174de6e0bd77d907adb8995c638bf7973e1174a2",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0341.png",
+      "bytes": 4161952,
+      "sha256": "ff477bd06fc177847d3dec487e8daf87724d7c740f95d44605a6b13186e5b668",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0342.png",
+      "bytes": 4161260,
+      "sha256": "4ad6b7e832685f253c1ba9f9a81364ab7f3830e575b2dc49a7d2b0f6176465e3",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0343.png",
+      "bytes": 4162736,
+      "sha256": "a714be55b667a1226a60e4e16bd851349e1f8a6139b51b5cc31b21a26253785e",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0344.png",
+      "bytes": 4163190,
+      "sha256": "01949f548f918bf877c6b398a220d08e2591de70a5206ee4ab22628a6a225b95",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0345.png",
+      "bytes": 4161653,
+      "sha256": "21855b519d17dd9bdc095470d11832424d16ae0680ded1f188d7240773efc5ef",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0346.png",
+      "bytes": 4160336,
+      "sha256": "facfcc58e3c737f4625e8317b939a85ef131823d6dc884728935e9cbc0ecfa01",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0347.png",
+      "bytes": 4156733,
+      "sha256": "498b428879ba41c256bb4cbe7f369cda8fa110bb9979855586317e7b9ee47bfb",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0348.png",
+      "bytes": 4157851,
+      "sha256": "65966396cd70c02fca3176a282c03466fa8f60476e36f933a845104a0e3352e2",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0349.png",
+      "bytes": 4155288,
+      "sha256": "809b7f86e5b6348e89947cf8e520288600fbc9ab40a0b9952d5323747b88abb8",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0350.png",
+      "bytes": 4153520,
+      "sha256": "b3f300c40a0bc8112f37c45f9bdc61e691a664597e4f9740b0010849732b8dc9",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0351.png",
+      "bytes": 4151796,
+      "sha256": "8ccd5a62e159c8f38cddeb274ed72ee198e02183b036752dd88e8e5e1ebd0837",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0352.png",
+      "bytes": 4148213,
+      "sha256": "348b8997dcd3160f74e211b40d7c378db2f1dcf3d6920347b2c75d95a5d5aeff",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0353.png",
+      "bytes": 4144690,
+      "sha256": "554569dbe6261e288277c2ae7839095b50813af0c490f546a7e366f1a9b81c8f",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0354.png",
+      "bytes": 4140452,
+      "sha256": "07c6bbcf1d4db1e4f2f632d781bc3a58f2f46453f49827a5a8b456d6a9a0caa0",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0355.png",
+      "bytes": 4140459,
+      "sha256": "91dcecebbbd784b24f3582107bc48e8c339b0fe0f0ad4ea6735e23c852bbf9de",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0356.png",
+      "bytes": 4135843,
+      "sha256": "b0ee430a64fcb67e6169b9f7b9ad88c65fd952e72352a492b045601310767990",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0357.png",
+      "bytes": 4131206,
+      "sha256": "a9f1902576244aa1109c107b2cb5124996a9c7cff5bf022902fa64fbdcbdcf96",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0358.png",
+      "bytes": 4125987,
+      "sha256": "6418c942dff0d9a6ed9cee01c41f67148ec8cb509b51064141cf63f1e5625a85",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0359.png",
+      "bytes": 4121980,
+      "sha256": "0fb40097c18c95bec4cb2ef9e360b6432285c97bc1e3f311b94f0e8998f60b2b",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0360.png",
+      "bytes": 4122444,
+      "sha256": "8b39385bd0447a1a1995761d7db2c8c2a9cdec02fdaf5a77215665a4fbc213cb",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0361.png",
+      "bytes": 4115814,
+      "sha256": "e3df610dd50e713469c456dca8ba8df85161747d3876c29b366a850a41eb957d",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0362.png",
+      "bytes": 4113393,
+      "sha256": "99e2037ed983f952f7ace020b61f26a95413c18f55edbce4fd0a0f4287b1a469",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0363.png",
+      "bytes": 4107293,
+      "sha256": "1c535301418b76a89a407eb409b4834d6b1a3ba7bf5879cc172a833ead39fc1a",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0364.png",
+      "bytes": 4107664,
+      "sha256": "04c2396d9bafc37a8d7d669cc8b0d22859b0ea9d95925f3584909bf241695426",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0365.png",
+      "bytes": 4098959,
+      "sha256": "139232a3215598388440240f721833a004bf36d7077a4d517677d98f6da358de",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0366.png",
+      "bytes": 4097221,
+      "sha256": "7eacb4953f7d5b9de91fb05473c48f281805cbeb93cff559f53030e69d1fa85c",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0367.png",
+      "bytes": 4091709,
+      "sha256": "31987a12a2fd16c8cfeb8ce411cc912575e3524aa00550c3d0e7e740bd88c171",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0368.png",
+      "bytes": 4080087,
+      "sha256": "e660a193793a7adb19eaaa2831e2dce29690696350d466fd9b543bb5c1b99a07",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0369.png",
+      "bytes": 4071846,
+      "sha256": "9e4d6f7bd8dff86cde5010b2d72d645899a661a074f7c037f9b9654c3cd5e911",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0370.png",
+      "bytes": 4067647,
+      "sha256": "8032d046066ab8fe20d3f7c7c7b1c5b4b2b2f7711ddefae31a128de1e623fe7e",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0371.png",
+      "bytes": 4057140,
+      "sha256": "f96250e86abd790c3885bf2866549b419e7e65900976c3a4cd73c60742b355d1",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0372.png",
+      "bytes": 4053333,
+      "sha256": "4329d5fa33688bab532f0277fba279a9106b0cfd9d4062b5555c3a5d4b936444",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0373.png",
+      "bytes": 4045310,
+      "sha256": "c894ea041a9e6c35a7eeec919e7121e7b9311f7dcac52ef202036f2fe20580cd",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0374.png",
+      "bytes": 4038273,
+      "sha256": "74c9b0629a0015a0d742b6543eb56aa6761fc6f17d83852b3868d9d32fc13a78",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0375.png",
+      "bytes": 4031904,
+      "sha256": "985b16e9eae22c5dabda3dd7c3d81809c58f7c689c9cd21447f383cde9bb05b5",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0376.png",
+      "bytes": 4029852,
+      "sha256": "72c961256e3f05f5cd49c0a93a89d1b63960fcf1cd163d2c5ecabb0479749cf8",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0377.png",
+      "bytes": 4019564,
+      "sha256": "e7fedf6ed75a4785d8e84be4fb68d441060b1edd625c56e69458a9abd7d4ebab",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0378.png",
+      "bytes": 4014448,
+      "sha256": "fd9df1b09fe57057857cad7b85d3c297eb3d04f6d78097a738c93c4d3194f80e",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0379.png",
+      "bytes": 4007159,
+      "sha256": "1da79331c4ac34de2079df8ef791e9c38988a660e51c13c4dab8fc5a385cb612",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0380.png",
+      "bytes": 4001337,
+      "sha256": "20edd701e71775232cf92000b09d5e9c77bfedd72fa1f34a993af2255f8466ac",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0381.png",
+      "bytes": 3993828,
+      "sha256": "f047b8538ef490ffad3a94c0bde16ce065b6196287d8769a7887dfc1ab165e4c",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0382.png",
+      "bytes": 3987196,
+      "sha256": "fe2e616dfa086f0f76a6fa6adf5c4792891bc6f3dab7d97d3ce43366d4ea2959",
+      "archive": "RATCHET-S06-F0337.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0383.png",
+      "bytes": 3979763,
+      "sha256": "33f412ec6301e73ac88e287613b179af7ab8a4a8a4e2d67c889fd816e5a42907",
+      "archive": "RATCHET-S06-F0383.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0384.png",
+      "bytes": 3974247,
+      "sha256": "669979b7aea6e6249347ba19440d4317ada592b7191bbed5b9a0797532276a44",
+      "archive": "RATCHET-S06-F0383.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S06/S06_0385.png",
+      "bytes": 3966295,
+      "sha256": "853fa82ded9bdbb839ee12f333d0619d53dfedb5ecb47b232f860fe23f9b27b2",
+      "archive": "RATCHET-S06-F0383.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0386.png",
+      "bytes": 4313021,
+      "sha256": "e6e47a18afcbfe73dfdd93282b08c49de2808f54c5d43193d1e908d48b4c9061",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0387.png",
+      "bytes": 4310625,
+      "sha256": "d1bb105093010d84d952d1eeb9aadd7e7fff0aa5f65715798e28a65d090790a4",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0388.png",
+      "bytes": 4307840,
+      "sha256": "3cf35ed57d2e2f20182131452ef72541c64acef15f0f2162fb05c17cd72e322f",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0389.png",
+      "bytes": 4305751,
+      "sha256": "ae621f1b8c23e9a080e76a9ac4d24aa6c299bb497f86960c017b79b1c7c5ab99",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0390.png",
+      "bytes": 4305683,
+      "sha256": "ef5551d3f0d1e7b816d8dbdc6329a9e2fdbd60849a99a201116404b44e5b77cc",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0391.png",
+      "bytes": 4302663,
+      "sha256": "ba2703efc06c16f6cab3d3129d8ac0172107c670da1a47ff50293eb48a3b3d90",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0392.png",
+      "bytes": 4302734,
+      "sha256": "ddfbf36574196586292150422af463c37671b303c72c6baba7add414e69af4b7",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0393.png",
+      "bytes": 4301107,
+      "sha256": "2ff9980d581a4b1e6af1784007d4fcc4183ed6468daf84733b98b6823b193328",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0394.png",
+      "bytes": 4298721,
+      "sha256": "5c5a38c7ab7d9e6c76a541ad2af06e8889fdce74104f3b36b44f8b2f6da691ea",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0395.png",
+      "bytes": 4297321,
+      "sha256": "5bd532e9978fe3e947f15566a73bc4f3a99ef3cce4eb626f93e5616b78a44647",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0396.png",
+      "bytes": 4298503,
+      "sha256": "07321b1266600925e15dae7b1c55006f08311883a9db877f7f9fe31b02e41ee2",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0397.png",
+      "bytes": 4301812,
+      "sha256": "61839ebf9bf6301ab4e4ffdad6fcd2a13b195d5221bdea7e1e4dea5148470da1",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0398.png",
+      "bytes": 4301396,
+      "sha256": "aac22843945d7e90803dc8ce25562298c1e003606fa77230925d1106acdd0be9",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0399.png",
+      "bytes": 4302911,
+      "sha256": "0b094c357223fb53424e6bbce82e72e670238958b9bec142e22a3311298fb55a",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0400.png",
+      "bytes": 4302354,
+      "sha256": "01177e6293412526f195927c5dcf259118d4c8f89dbddddb88e2bc6a6e1793da",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0401.png",
+      "bytes": 4304738,
+      "sha256": "4df3d84ae2223bc246cef160e4857c7334627be68e837351154807b97a70a102",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0402.png",
+      "bytes": 4301430,
+      "sha256": "8e5adc0e2070cc528145102123b7b241672fa56469ea3590704b9921a6ce8922",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0403.png",
+      "bytes": 4301481,
+      "sha256": "20d99d5824bebeb184bdfff405782d06af44dc09868b82773f45545260710cea",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0404.png",
+      "bytes": 4301572,
+      "sha256": "f2125ed03593829da211a35a84e205a6bfad3ff0f5db69a2a68ea39db1a74a95",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0405.png",
+      "bytes": 4300758,
+      "sha256": "2782240e77c161c86f167aebd5104ad708bb02512082124f6497134c5c6f668e",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0406.png",
+      "bytes": 4303370,
+      "sha256": "2f34271d6697ece149a1220b2ecdb31b3f2c576e785db657246f100ecdcb779b",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0407.png",
+      "bytes": 4303322,
+      "sha256": "2c1118e643882812d33bb20989921c8547643566cc095ac54f558c409b5bc3d7",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0408.png",
+      "bytes": 4300654,
+      "sha256": "3b84033d5c47dc510508ab44aab54671be92553affc09f86f037421b9f8b2521",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0409.png",
+      "bytes": 4302459,
+      "sha256": "370eb5071d06efad1b05b33f869b1504b964c9ee456912d91cfe49c19533b5d3",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0410.png",
+      "bytes": 4300285,
+      "sha256": "ea1a635c7a30186ed7836ec705dc38007af6192cae1aa30cab12c37135892dc8",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0411.png",
+      "bytes": 4296325,
+      "sha256": "c766032ed5edf424594ab75d094964cb627af32331c4edb1b9d57c3dc9eef74c",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0412.png",
+      "bytes": 4297077,
+      "sha256": "3420cf0d24628c7268b66d6efc70903ec123cb2fea3ef83d86a02882da2cbe2c",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0413.png",
+      "bytes": 4299368,
+      "sha256": "0287f9beabf1a8efcf6dce819ab32c7a35becb885fbd458326a0918649dc46a5",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0414.png",
+      "bytes": 4296949,
+      "sha256": "7e30537c1932535ad0a265deb266b83aadbe593d217ad0c6deca45db3b650505",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0415.png",
+      "bytes": 4299813,
+      "sha256": "c215618a60a8f2fae14acc5286836e86740528236dc900ac44d05d4bf784ab16",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0416.png",
+      "bytes": 4299009,
+      "sha256": "6e475a07cd3bc79172158b977a0d1b8cbf83722db81122e9fef3e530d873c781",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0417.png",
+      "bytes": 4291189,
+      "sha256": "3ea255c5b4ee187f243acc3b6485c1618e0d16dc9ab78396bc7d362c051b08b1",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0418.png",
+      "bytes": 4295682,
+      "sha256": "489e8c8e8848949f0e6f748a941aa5f5f1afa99b77871a9c162cfcc062e9271c",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0419.png",
+      "bytes": 4298551,
+      "sha256": "d52826d79f570193762a5c7a91aa8b079f9209da78cb93dd55da9a2a0044eafa",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0420.png",
+      "bytes": 4296187,
+      "sha256": "0cef959f5f103c4639480dc56492561ae024640255403f5cf9b207fb1d71a4ab",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0421.png",
+      "bytes": 4297356,
+      "sha256": "a0e4ccd501bcdd0912e161f70a0ee32f0865d18890f041c0cd5328b3cf3232e9",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0422.png",
+      "bytes": 4297866,
+      "sha256": "6881c8f0e263d82e6e58433e5d9e6e5c1d83cce09039d5390015c529a42e14ae",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0423.png",
+      "bytes": 4300160,
+      "sha256": "5cf4eb4ea69e7280d5d17d77eecffda0c1b3b2ca42871593afa9f1753276f197",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0424.png",
+      "bytes": 4300196,
+      "sha256": "58790ba389718158a7414e2a6a126fb25fbb0a92dbe8a50cbb18dcb128f52ff0",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0425.png",
+      "bytes": 4300429,
+      "sha256": "4fb08b03b3becfad56204dac27f3b69a578d960f44083b84b9aabc2d965e95e0",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0426.png",
+      "bytes": 4301620,
+      "sha256": "948a9de70175e85f0c6eea423afcf61e6f4b60a35176b05a0cb85aa238dca0b9",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0427.png",
+      "bytes": 4300579,
+      "sha256": "16cb91cc7b3f2f791469b19f68603249f9065485671468857b337892a06710d9",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0428.png",
+      "bytes": 4298156,
+      "sha256": "aba25951bd29a36b412a4066011b13de34095a1cabc37c214a3ec0c0e8e09281",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0429.png",
+      "bytes": 4294463,
+      "sha256": "7c1e6e2f97e0d4989aa5a3da50dcdfaeae68965bd84398bf06d4428bf85c115b",
+      "archive": "RATCHET-S07-F0386.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0430.png",
+      "bytes": 4299368,
+      "sha256": "4147888a220eedee971f6035d1a357d820d0624bdae1178de9af7819a102457a",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0431.png",
+      "bytes": 4296114,
+      "sha256": "3f3866524673cf506d689c862745573cf4dafa007baca85e99bae1dc4236dc5b",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0432.png",
+      "bytes": 4293308,
+      "sha256": "b3f469ddc482e8f8788d9cdc3d10bd9269d2380d97562922e0af121ba2eab165",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0433.png",
+      "bytes": 4293938,
+      "sha256": "782a1a351cc0e950e09f580e3986e01a29b212491bd6be48a351e7834c32a042",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0434.png",
+      "bytes": 4289762,
+      "sha256": "e102f140ff2750f99119660b217570d185e840553dcc0b5a626ce5d6f9fd5afd",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0435.png",
+      "bytes": 4287522,
+      "sha256": "4b9e106e0af31c917e3f955999e1bee7554d6af8d03cb193f4cdcba2e2349559",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0436.png",
+      "bytes": 4286354,
+      "sha256": "138a6398fc992f1bb71e7b83d1981bd6e3ad3d659d814ea1b0967933667d89fa",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0437.png",
+      "bytes": 4283183,
+      "sha256": "b5025f8970ba10c932aefad07eb23d19fa963eebbb4778e62d28a1177b6641df",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0438.png",
+      "bytes": 4282442,
+      "sha256": "22b0bfa969d2b3332f97fe599e818e15e73e09565b74d9bd5df1772d26b681e7",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0439.png",
+      "bytes": 4277458,
+      "sha256": "dbe255dcff7a6987e172ab6abe8a00184255aa065fb01e29d571ec5a85688d4b",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0440.png",
+      "bytes": 4278010,
+      "sha256": "d2ca2532213a0544c22c9e6ff25849747627584b7eee2595afa42b2ddfe8441b",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0441.png",
+      "bytes": 4276987,
+      "sha256": "9c57c8389306aa1e1423d059d98050d22c6993321af3d1096a32ab975c8ac8a2",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0442.png",
+      "bytes": 4272978,
+      "sha256": "e66ddcd22c9403bbbfb78e0ed8e6647a87ab2369e31590127ab2fb0679a2db4c",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0443.png",
+      "bytes": 4272002,
+      "sha256": "729c3fe44436e71f568d4479faeca6f9f1d9ced6f8b9f3d9bea71ddbea9e1a37",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0444.png",
+      "bytes": 4270781,
+      "sha256": "564208da9e5fdf4f3aeafbbff6872a80682367d6c5787c9c45ad4bc079ab8547",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0445.png",
+      "bytes": 4269406,
+      "sha256": "d93eaf723498a4ee18246954b72ed735ed9f37d9fe5a7fd86ddd811d03472b53",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0446.png",
+      "bytes": 4268982,
+      "sha256": "7ce0ba705c2e1171102c3520c764cf9bebf18888c1e9985e541da81f47fae2d3",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0447.png",
+      "bytes": 4265469,
+      "sha256": "4b8165b772b1006fecf306a7b68268310f0a281b9b2657b0ec164832d670333d",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0448.png",
+      "bytes": 4266953,
+      "sha256": "b64fca8f33499de1491dc8aa1153f495903f77116e97eff502cf27188a51a5b8",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0449.png",
+      "bytes": 4264430,
+      "sha256": "82911513aafab723120ccc87f0e88bd5b7d73a9f41d90223b904be2162d1464c",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0450.png",
+      "bytes": 4260865,
+      "sha256": "ed99220a1b373e482d766635329c2bcf083d9c4a80ed13b7c6417da642cca8b9",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0451.png",
+      "bytes": 4262899,
+      "sha256": "3401c8cd875d6f1ca47b7cdfb011d5531c332451e1e2b48a6e7d82532d14a70a",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0452.png",
+      "bytes": 4263371,
+      "sha256": "835b25e09a1e2c2926ca166c5ca07f3aff64d9c052f58ae04a423dceff6eb7c1",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0453.png",
+      "bytes": 4263532,
+      "sha256": "e7ce3ab88bff61f3676ea3a633f03bbe217e894a5e040ba700023400d74815ea",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0454.png",
+      "bytes": 4264282,
+      "sha256": "1b02fb4a8228f7fdd7b22f8260565bdffa1ea9e5983a616f4af20bc4931736c7",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0455.png",
+      "bytes": 4266474,
+      "sha256": "06e92c29c7afad559a7a20842dbcca1c39b2f6b78f7eec9ae17dddf6ddbb7b57",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0456.png",
+      "bytes": 4269849,
+      "sha256": "0799c5f5b034c44db4e65a79466ff6ce3dcc94e45fbf82fe04a18b6fe4d3ddca",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0457.png",
+      "bytes": 4272654,
+      "sha256": "be919a6cd8bc8f46c3d0672f85bdcb763867961460c288223cf0a13d6023a019",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0458.png",
+      "bytes": 4273428,
+      "sha256": "0d6293ffc798d2ca291fa1c2bfd60943331de0b0157363c50ed7975de4be3d66",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0459.png",
+      "bytes": 4274574,
+      "sha256": "6039cc45309bd08f6f8a52d476ba1ccd5ea3c8135780476f15e46f657fb0952f",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0460.png",
+      "bytes": 4277331,
+      "sha256": "29d624e258b766b668fcec5e63ddfdd0b38facd69e9fca265847ea549361cedd",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0461.png",
+      "bytes": 4281933,
+      "sha256": "3126c1ea801471eebfbf56a79aeea23a53ee369c9971bb59bbaa6a4cf24b2117",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0462.png",
+      "bytes": 4280805,
+      "sha256": "c47e0064146a935fedf86f900a2179f017417fd435cbd105212ccaab138b8802",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0463.png",
+      "bytes": 4286329,
+      "sha256": "b5be022f78eb6f121e655df081e4c6eed98ea1b5927bd332d1636a1ad9b6829a",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0464.png",
+      "bytes": 4283108,
+      "sha256": "65511521ce7a37857636db9abc11ae86b1ab6b6fece0f4f8bc3b54f22a84edf1",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0465.png",
+      "bytes": 4283143,
+      "sha256": "6d7997b21fe7a0b824c5006ddc630911fe9f0e37155f2641c339b2d7930f4df1",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0466.png",
+      "bytes": 4286765,
+      "sha256": "9fa59eb29d2679230163a3835816e5eacbcc19c00d46adaf476ea0cb10c42a81",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0467.png",
+      "bytes": 4287114,
+      "sha256": "f094189f65eaeafa49952ed7ccbe26c0c97287a7f1e53bc981f5039993166f68",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0468.png",
+      "bytes": 4292793,
+      "sha256": "1cf03da9cb00d754cfd47f50a90f0151b119e61ea760f4ae521465d177885344",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0469.png",
+      "bytes": 4290324,
+      "sha256": "bab16a16c664581d96248dcdba47b34067421a0c0b7608242706847d52c0b2aa",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0470.png",
+      "bytes": 4290450,
+      "sha256": "4af338ced578cff4e3fb706efb3185c7d4b4394f2f5dff132e0eb065b6f08211",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0471.png",
+      "bytes": 4291144,
+      "sha256": "2a6a832319d8b1f942eb4712dc3295828b464b5b082053beda85e2ce6f6214bc",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0472.png",
+      "bytes": 4296043,
+      "sha256": "78d36287a79f57483e73ba22126cff142ec580356232c3ad92cb35b498f5d2b7",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0473.png",
+      "bytes": 4297379,
+      "sha256": "0b555643427252053fcfc0d46bc049feedde2cb5c4907bc5f70235b22840a2e3",
+      "archive": "RATCHET-S07-F0430.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0474.png",
+      "bytes": 4298810,
+      "sha256": "c661b5e0e28ae096d1a3d399ab01f99d3a68590c9cc223be2258086e19c3db84",
+      "archive": "RATCHET-S07-F0474.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0475.png",
+      "bytes": 4299378,
+      "sha256": "0f0b1679e18330d469425c439e9f693fcb58045f8728fa93891433c976f0fdee",
+      "archive": "RATCHET-S07-F0474.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0476.png",
+      "bytes": 4303246,
+      "sha256": "e2b36d1197c88166c1e4bed933151673a708380227b1e808c40ce3fd09fd18b1",
+      "archive": "RATCHET-S07-F0474.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0477.png",
+      "bytes": 4302572,
+      "sha256": "bac1ebc3da7ec6cbd47eba35bdf7eb8180a2a938090b07e94c0386d569abd116",
+      "archive": "RATCHET-S07-F0474.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0478.png",
+      "bytes": 4303359,
+      "sha256": "91e2fbba975b1bd44be049a27ca6e59ebcb22f7fc4f202342071504ba946f673",
+      "archive": "RATCHET-S07-F0474.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0479.png",
+      "bytes": 4307717,
+      "sha256": "a1cc2e535440ee193c160cd4da635a70f9f4ffd8293a4b6e0c6db02ca40a3084",
+      "archive": "RATCHET-S07-F0474.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0480.png",
+      "bytes": 4305236,
+      "sha256": "1c4f086b671c8a3258faeabb7080f4f810888cd6bc8cbbfcf6c2e96753c3b333",
+      "archive": "RATCHET-S07-F0474.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0481.png",
+      "bytes": 4306540,
+      "sha256": "e20fbd60f6bc74437709c31eafdd59151690b4580d092cb862a72470f3e9eeed",
+      "archive": "RATCHET-S07-F0474.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0482.png",
+      "bytes": 4309172,
+      "sha256": "d5bd7fa4c9bb059d29ae3e679dcfd2dc1747cf7db430b11b0f9412bd6e76d2c7",
+      "archive": "RATCHET-S07-F0474.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0483.png",
+      "bytes": 4308046,
+      "sha256": "1d76dd6f71b5c9e3188ba78867d281181a8211a33d7f205e1052ba26d53dee40",
+      "archive": "RATCHET-S07-F0474.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0484.png",
+      "bytes": 4309262,
+      "sha256": "cf8cfe5dde729a3eac17a432cdfa72ab531fb0f646a165bd7b6df67992b49420",
+      "archive": "RATCHET-S07-F0474.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0485.png",
+      "bytes": 4310049,
+      "sha256": "fe872ec006495af7767c7b6922b772a6ea5991c187c77875bfe2b723820d7449",
+      "archive": "RATCHET-S07-F0474.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0486.png",
+      "bytes": 4310233,
+      "sha256": "bcd1cf55a7eda6be0479fe1bf89388d0fae890ef8c794a2bf219464feecd923c",
+      "archive": "RATCHET-S07-F0474.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0487.png",
+      "bytes": 4311030,
+      "sha256": "5901f26173f116c2e5314e71ee5c9e315df3e67d4c0c9706a08bd384a65e0b53",
+      "archive": "RATCHET-S07-F0474.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0488.png",
+      "bytes": 4313100,
+      "sha256": "ae082159ecb8139bfd6c0786455c7b7ca88593ea112b6654eecf955325ef24c8",
+      "archive": "RATCHET-S07-F0474.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0489.png",
+      "bytes": 4309150,
+      "sha256": "1e1020b6daffde64a41364a50faafed1b6752ecc24dde5d6ceaf118201ff5c17",
+      "archive": "RATCHET-S07-F0474.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0490.png",
+      "bytes": 4309837,
+      "sha256": "3f462f139dab6cf5b416addc31316d83bc66a87a62c268a1b9b0876199d585f9",
+      "archive": "RATCHET-S07-F0474.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0491.png",
+      "bytes": 4310846,
+      "sha256": "e67f8f17ed123c72438167707b358f31d2bf9512156d3b95d5467f39936e262a",
+      "archive": "RATCHET-S07-F0474.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0492.png",
+      "bytes": 4310939,
+      "sha256": "6330abbe6493b65864720f2cc555f02be83d13355d2ef4b77392e007879ed0df",
+      "archive": "RATCHET-S07-F0474.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0493.png",
+      "bytes": 4310961,
+      "sha256": "9bb014499e340694acc7036bacf905c2d08d50f6943c859434c7b326f82f68cf",
+      "archive": "RATCHET-S07-F0474.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0494.png",
+      "bytes": 4310258,
+      "sha256": "a682189481cd18c996b1e4a8615c6ad314aa63e77ca180e04949d289db146529",
+      "archive": "RATCHET-S07-F0474.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0495.png",
+      "bytes": 4311501,
+      "sha256": "8220a1cbd4dd52ed6befd1b418abb7c01f6258f656ebf6d5d277f6c434d50c45",
+      "archive": "RATCHET-S07-F0474.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0496.png",
+      "bytes": 4308928,
+      "sha256": "c95bbdc57c68da4556768be2a1b551c2c7f7ad9bf1bdcbec7941a2dbfa0ab298",
+      "archive": "RATCHET-S07-F0474.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S07/S07_0497.png",
+      "bytes": 4309276,
+      "sha256": "f5b9e369298d55a25ad4f8f497f2e81ce68d95ee59ec8c62a5acb5e538b9f8e3",
+      "archive": "RATCHET-S07-F0474.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0498.png",
+      "bytes": 4327985,
+      "sha256": "b5d314e1dd48f1bd13c3ac44e178c87804766c5c7126b4aa1687aaf9626d30d4",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0499.png",
+      "bytes": 4330673,
+      "sha256": "878aeac1bc31ac22d0975f6854525e5aa94c791b7a8cb7f380945f885ca2f37f",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0500.png",
+      "bytes": 4332891,
+      "sha256": "30a3088db3a490ee1632cf4d17c7d92dc094780d4a2bf5b988b482bad4bbfe01",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0501.png",
+      "bytes": 4335897,
+      "sha256": "04391ee33b2497b7a4ec90a4097301a1f4d77f10e479097d457a6d354ea80e48",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0502.png",
+      "bytes": 4343300,
+      "sha256": "abda1ed2961d9c433e39ccd05ddc0544215db3be35541bf274d2450756c75ce5",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0503.png",
+      "bytes": 4347370,
+      "sha256": "85f1d9c6162268baf07c89a85d512811bd8d0548309c81d8b61f775ca4289812",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0504.png",
+      "bytes": 4352222,
+      "sha256": "4f8a0c1aee1ac30680818e8ebc069f7939069beee1b760bacd287b07b5fa6019",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0505.png",
+      "bytes": 4356344,
+      "sha256": "2b1800fec1a8281da9114a523f8593faac0e812e5c1200a71b27476ff81fdce9",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0506.png",
+      "bytes": 4362806,
+      "sha256": "d1fa26a77c44b03723b42a6e32a7aec38ebe562cc8bdaada0a7471e8d651455f",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0507.png",
+      "bytes": 4361993,
+      "sha256": "11541cbca222aa76cc6c180809437d60b9a5daf1160882604a02ffe34af8f51b",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0508.png",
+      "bytes": 4359019,
+      "sha256": "041d88e1dc66d31d5602bd7f0356af774ad6182d1d39ac491fdad4e848e713bd",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0509.png",
+      "bytes": 4352387,
+      "sha256": "b2e127f2413925ff5c8c24364682ace7cfd06a54c9fa05df13ad1768d8850fbd",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0510.png",
+      "bytes": 4346362,
+      "sha256": "e98c900e8c2851536e47931fbd7c2b45dd89942d0dcee6ab5bc9a5a50f04a477",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0511.png",
+      "bytes": 4334715,
+      "sha256": "0049c5838a219464a0aa414d34e0a2945ba27c23e8babd87eb58b83d4a701572",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0512.png",
+      "bytes": 4323283,
+      "sha256": "92324bd24738ed089b5e1e1b6ecee2afe3b8196e2fa64936f1e64833c8ae32b5",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0513.png",
+      "bytes": 4317812,
+      "sha256": "586d9f8ee460f80dbadc843fe895351ed60513acf0eda6ad429e953f5c510aa7",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0514.png",
+      "bytes": 4312284,
+      "sha256": "26c6a2998b007d444e48147ed81f77041fbe9fec6bb425ac107cf6378f6f731f",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0515.png",
+      "bytes": 4305354,
+      "sha256": "fe9393ac326ac417d30b4a22656d889d8e9f43dfc8b5877bdf8a6cf05b8e8a5c",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0516.png",
+      "bytes": 4296803,
+      "sha256": "06b8707487c410dbce8174712c06bc27bc345fca78b0939f1fc02f1400f770a6",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0517.png",
+      "bytes": 4289530,
+      "sha256": "de68ce91ea1d599ed8b1f9beb172b3972816847f9126f5fd2c92b416c9543eec",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0518.png",
+      "bytes": 4282942,
+      "sha256": "549096d5bdd78ac6a50c79fa25503140687af4dfdb0717da8ef2acd0b00b267d",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0519.png",
+      "bytes": 4276294,
+      "sha256": "0a7f98b98f7730c374bd86c8542b8b98df9f26412f30452d75b9b219b7a859d0",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0520.png",
+      "bytes": 4269914,
+      "sha256": "1b7ccf8ce2aa6cff4b882e2ed6087a3f476c0dbf40b9e6a6715827c23f470b66",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0521.png",
+      "bytes": 4265042,
+      "sha256": "445432d93e9c1e15c1dbb67a1564923e96ecd8d5a5f4bba7392f6106c004deda",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0522.png",
+      "bytes": 4258693,
+      "sha256": "42dd65dcd8162dc3f5a12d0d3b21d21ddc1bf203e5218b610d543736a2c2213b",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0523.png",
+      "bytes": 4252920,
+      "sha256": "3bbc48c7cfa8332abddaa36c493609bc0850973e0205f62cd3f78cc67ff49333",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0524.png",
+      "bytes": 4250990,
+      "sha256": "c5c0a769369c96c6d46cfef77e246c429f10c2513ee6d9bdcae77a7af8169f8a",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0525.png",
+      "bytes": 4248072,
+      "sha256": "f4b55f1525f8a065fca52c4e69a99f1209f223a825ae6e72cec8191fad6b1980",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0526.png",
+      "bytes": 4246390,
+      "sha256": "44796dff946dd6338b2beb94337a8940d6825bbdf49afe8817f6a3f3e2fa5a36",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0527.png",
+      "bytes": 4245412,
+      "sha256": "d346d5becf62295b6b1a99da216d6b8d19ccf6b90ecbff6fc4eb91f1c20fbc77",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0528.png",
+      "bytes": 4242882,
+      "sha256": "9160d848713c62f265236b984f12d8c3b962a1d1e951f09e90c359d775fff827",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0529.png",
+      "bytes": 4243344,
+      "sha256": "a9fd32017abeaf9f53c90ddd868418240df5508471c509d027c6b27ed216bb85",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0530.png",
+      "bytes": 4246467,
+      "sha256": "77664a3fd46be1fcb788122b9b5342051e2bc54e06ec199aab5e4e900da0a07c",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0531.png",
+      "bytes": 4249547,
+      "sha256": "f8826b3fad4fb17642d8ef257c2e7559e75aa9296fe82a589dbb33f8a5c8411a",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0532.png",
+      "bytes": 4253095,
+      "sha256": "749c9e0560171eacb40412cb327e61475b498aeaecaf5abdec3a81ec88983e9c",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0533.png",
+      "bytes": 4256515,
+      "sha256": "50e3a919e52733dda343a849da9bf2ec21ddf03a13e3baafc69c51a4a8f0a8af",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0534.png",
+      "bytes": 4258882,
+      "sha256": "b4deaf1598073c7f2718a6286b9189ca33a8e21fdc4da2c09bc96e0563bed039",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0535.png",
+      "bytes": 4261954,
+      "sha256": "eb8dc69966681bfc4eff1fe2d4d0074ff3665e88560a1df753cc02dc6fc1cb44",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0536.png",
+      "bytes": 4264063,
+      "sha256": "8168bf03b8a7fdab07aa68b4f8b74dde0d14a4c3b8b5b5acddaccb1cd397126d",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0537.png",
+      "bytes": 4265081,
+      "sha256": "957fd718f140b66f74492969b13cd3b3ad6d8ed4345335e8847e7fb021be5b43",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0538.png",
+      "bytes": 4265905,
+      "sha256": "c6463a880ba750ed502498cd5a18afb5378b2de6934924514b45c863ef895a71",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0539.png",
+      "bytes": 4265806,
+      "sha256": "1ebcae822d84f4602c7cce1567c641fb7d4a315db7b4f6100fbab0dc673783d0",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0540.png",
+      "bytes": 4267485,
+      "sha256": "f873678e560347416b78aea6da85b8a53042fc214ef2c02f72bf1de7f7ded7f7",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0541.png",
+      "bytes": 4267272,
+      "sha256": "4a671d4be5d5d354708ea9a96cc16369b1fbdf2285b704c06547d3af552d431e",
+      "archive": "RATCHET-S08-F0498.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0542.png",
+      "bytes": 4267116,
+      "sha256": "337afbfb167bca4c7135d0a49899bac971828d9a34841916c473dcf79a8dc156",
+      "archive": "RATCHET-S08-F0542.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0543.png",
+      "bytes": 4266525,
+      "sha256": "1a50fc2cb0879c987d2bc61c96588029f74d2aef8cd29789b5407af3f72b7c3c",
+      "archive": "RATCHET-S08-F0542.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0544.png",
+      "bytes": 4265547,
+      "sha256": "bf7a5a4fbf210b2f7425653c860bbd20cba9842951f275b0e32d8eb11bb387e1",
+      "archive": "RATCHET-S08-F0542.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0545.png",
+      "bytes": 4267357,
+      "sha256": "06bd4f589240b4a1d7cf203160f5ac3120999e1261d6c6dddbe612e67703abef",
+      "archive": "RATCHET-S08-F0542.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0546.png",
+      "bytes": 4266896,
+      "sha256": "22c5758a6a6680b2436b74868b8330d92f495ef6c204bf27d9d4135d5229a410",
+      "archive": "RATCHET-S08-F0542.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0547.png",
+      "bytes": 4267037,
+      "sha256": "03d5e7c3fad9bf6997b4d9d9568f02c3717984ae26660a7a74e9b9875d551491",
+      "archive": "RATCHET-S08-F0542.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S08/S08_0548.png",
+      "bytes": 4264666,
+      "sha256": "035fa57356ac1b098762ed049109a43274d47f2ea53800d94e020dd876547eff",
+      "archive": "RATCHET-S08-F0542.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0549.png",
+      "bytes": 4468384,
+      "sha256": "d8e515187ebdf6ed0e2c917ad76e3ec48a0272d31ce67d8dcb8b2fedf427f9bc",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0550.png",
+      "bytes": 4465324,
+      "sha256": "babeae4b4adabb3a0dab7939a30e10cb6579d4159b4367e3471a774f859e68e9",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0551.png",
+      "bytes": 4462306,
+      "sha256": "868c35dd464af6e76dddc2e50819bc619caa0424d92459f50cdb15c0e37815aa",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0552.png",
+      "bytes": 4460082,
+      "sha256": "a80a108f7d05c7db571ea22fab8283bed8d6b7b66d6e4cfabc48b27f5fe863eb",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0553.png",
+      "bytes": 4457293,
+      "sha256": "f4e891718048400947fb6b5d4a8f63525f7f6b4b2aae02d8f26e34aa6f6612b5",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0554.png",
+      "bytes": 4454909,
+      "sha256": "320bebc8f48a9da8f181e873c7105d93dafa27710d478bb2bed713a5b6e4ce96",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0555.png",
+      "bytes": 4452115,
+      "sha256": "19492d94e8514e6b6f4665c5505d230492d004be166a519d129ce1ded76fa11e",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0556.png",
+      "bytes": 4449370,
+      "sha256": "e1ce3473b152093bbbaba1c98e9c40e3c017621f478f02579e7a83b4c3862a75",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0557.png",
+      "bytes": 4447210,
+      "sha256": "2acf156b6da917ea826c9b7ea77414029610953dfe92278eba29bf91989137fd",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0558.png",
+      "bytes": 4444397,
+      "sha256": "6f1bd97010ba749170fbbb368ca7be7d3d7fcdea32ae119015e70b743e2e9a43",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0559.png",
+      "bytes": 4440631,
+      "sha256": "2317d6dba2cccd6bae2197c2f08807802e7d847821b0b3d727ab2617d0db7e50",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0560.png",
+      "bytes": 4438959,
+      "sha256": "507d07c26fbe47d7f2451581ce87f70a1f6b8c4a118a479659203adbe145ae3f",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0561.png",
+      "bytes": 4435565,
+      "sha256": "479f8adcfe1d6f19f9bf07624447b322934a91c7b050d1f53b582c189be48d34",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0562.png",
+      "bytes": 4431790,
+      "sha256": "48401fc17280d341458c84530e8dc1406ede2d16ff012f41dd69877319dd51ec",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0563.png",
+      "bytes": 4428622,
+      "sha256": "ae9c5988a4a7a5cb7ee4792d39562353fbe71ad0b84272bc17714a2e1e268c9f",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0564.png",
+      "bytes": 4427011,
+      "sha256": "950123045774ac430dd928f83cdbcb901d07ef5b0359d1ab2850df19949ba649",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0565.png",
+      "bytes": 4423697,
+      "sha256": "59880cb066604d72e2916417230ec32524b77e99e155658ec911322a92f730a0",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0566.png",
+      "bytes": 4423056,
+      "sha256": "96b423c20735767a8c94a28dbb743977b78222671789e042b76ea54b3261a109",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0567.png",
+      "bytes": 4420748,
+      "sha256": "0a19f1981ec9ae882cc8b6bce862da0198778fb1ff085ea230d06556da1fb1dc",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0568.png",
+      "bytes": 4417663,
+      "sha256": "c16819d47d6a16441d6cb02acef30720b91127032a5950558dff1a0ad4277b9f",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0569.png",
+      "bytes": 4415478,
+      "sha256": "3880e445f5bf91b2c2ac49961411604e60a9044939e2da700f5f8bd3da1e5468",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0570.png",
+      "bytes": 4414056,
+      "sha256": "f14f08e96f99d0a2138b4465d750ea27b7e03afcab3d078014bfe57d82b39dd4",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0571.png",
+      "bytes": 4411432,
+      "sha256": "9de241748663676bb5e8183d900c9448ba92e22afb0f58444073a2a7c72313a8",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0572.png",
+      "bytes": 4409072,
+      "sha256": "43220e8345b27926703670b97501ee40e54c53083f18560a3df1b8ed66e39101",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0573.png",
+      "bytes": 4406387,
+      "sha256": "414e1fe930fef0628048b7fa302efe56d9705c20e795ea6684e11c7edf2fa386",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0574.png",
+      "bytes": 4403077,
+      "sha256": "3a09d6fdab1be59c0dbfa175132b80f517c04ad9be6eec93b067cc3468800d0b",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0575.png",
+      "bytes": 4402497,
+      "sha256": "ff50ea1d5c6babab9679d91367a1b1c842b472d26fca5637cf96c91506075fd9",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0576.png",
+      "bytes": 4399708,
+      "sha256": "9460c9e836098404b6857ed89fe490ec177ae24286ffb486f8e9f7699bd1d29a",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0577.png",
+      "bytes": 4398069,
+      "sha256": "995c89ec403118671ec95c11c44f1f71c8b7b3861d6cef5902a8dec721779337",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0578.png",
+      "bytes": 4393779,
+      "sha256": "5229d9e31a2829df89b90b7d6e678a11d10044f0a9c7415111515d7df5235fe4",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0579.png",
+      "bytes": 4392395,
+      "sha256": "d1ecad2b883c844ad71520ed63597206deda341cbd0f977b171e8cfb5f6e9fb8",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0580.png",
+      "bytes": 4390176,
+      "sha256": "ac3b303e333303d2aa463400e8df1174add0b4cfa0c30d07f6fe7bb3a8ea0f70",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0581.png",
+      "bytes": 4386923,
+      "sha256": "584bd4bb47550b9779453a096f21e3d45d4de73215c35efc830b3cddf5126433",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0582.png",
+      "bytes": 4384297,
+      "sha256": "3edf9bb82ae3831dcde82c4ee89f93724cd207f1995baef2db3fabba27bb7b20",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0583.png",
+      "bytes": 4381172,
+      "sha256": "b83b2bb1be40ba35d494c1dc4f5bfd38a681afda4615217b38e236b35449af12",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0584.png",
+      "bytes": 4380320,
+      "sha256": "e69b50456a45596bf7b39fdd6dabc7c5ef94957c2df179233795da831a33a2c0",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0585.png",
+      "bytes": 4377181,
+      "sha256": "4661ddac57fa0ad81c95e582ea0193937162d4ead30c43c90132a6d3f1530dca",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0586.png",
+      "bytes": 4374658,
+      "sha256": "f31e5b6bb59ae02c39583367153fe1e358c55cb2d4c015866e5f1f7a243d497c",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0587.png",
+      "bytes": 4372304,
+      "sha256": "3a8c2f98bb64758c467fefe6018c1048a8bb90fe370d1483e333d0310c18a47f",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0588.png",
+      "bytes": 4371858,
+      "sha256": "0750bc312d0d4b34a6bae56218bc0f3e451103f7821ec5fa2c25d6c13238b4dc",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0589.png",
+      "bytes": 4368488,
+      "sha256": "585fad00baa449c6c3f8a274d7edf5cadd50fad464810e6bad703d631b4853e3",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0590.png",
+      "bytes": 4365827,
+      "sha256": "4aa78b088052b2c0b42f37c5bf1c29163c33e6e85d945eb423fe9b52bde5e350",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0591.png",
+      "bytes": 4364652,
+      "sha256": "c5042e26fddaa4f39e5a55d3818fbff30228691bf06440f08759f33f53ec5226",
+      "archive": "RATCHET-S09-F0549.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0592.png",
+      "bytes": 4362241,
+      "sha256": "5eb2ff26594743da5708f34d7415cf806dae2dd3714d94d1c5384db51753dfc2",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0593.png",
+      "bytes": 4360476,
+      "sha256": "5fe91f10317d05bf73aac2557eaadd232d1ac80b09b51f2e79225f1569d78999",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0594.png",
+      "bytes": 4360246,
+      "sha256": "85bc82e69175ab9a572a7c14cc558a1ca755a8b24eb17faf30eb4cb694eb65bc",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0595.png",
+      "bytes": 4357077,
+      "sha256": "ed01e366ba79cbc141203bdd50f865be59042a3e1bc30d45f8520031b170525c",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0596.png",
+      "bytes": 4355314,
+      "sha256": "183847f4e69714eaaf5e40985dfa389a7b5adbea8444e37996dc044eb26eb38a",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0597.png",
+      "bytes": 4354479,
+      "sha256": "4a10c167eb92f6c479bd8160ee2c0dc1b0543a2d9bde2cffb482619f376143f6",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0598.png",
+      "bytes": 4351845,
+      "sha256": "597026fcca0bc2eec50f2bb4932c79a76918c1c0f636eb52f293710e4f07ba0c",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0599.png",
+      "bytes": 4350845,
+      "sha256": "f01e77758085679abffd05c1b012f17eecb5dbb8facb7b87891609cac8e07a5a",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0600.png",
+      "bytes": 4349304,
+      "sha256": "fd404ec3a9702a21515a28c3563b5eb5226ba74dacbc655db1889c09862fc619",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0601.png",
+      "bytes": 4345733,
+      "sha256": "016db7d50149a67c2f7bce5e6054c7b616ea3ee17de897ac705af727ae2a9f06",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0602.png",
+      "bytes": 4343777,
+      "sha256": "ada79851cec0904550e11450ea3e7807d0bb39f2b7b276e1ed864567404cbfc6",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0603.png",
+      "bytes": 4347615,
+      "sha256": "96573a516914de22dda3ab327c6af0ca29f7b26270b293c206b5c2d75bea9b6f",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0604.png",
+      "bytes": 4347692,
+      "sha256": "096f380ab60b4122aa673a22f5fa66ecc3e6aa2325fed93f6cfb3cc9d73ff842",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0605.png",
+      "bytes": 4346162,
+      "sha256": "1f1a73940be3ea2eb18c0469f563fec96c4eb27905dc5beec04f28f51561fa8c",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0606.png",
+      "bytes": 4345875,
+      "sha256": "43d7c3ea84a61039929ff4791179cf7053237692b5ff93ebcbadf19b9843526d",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0607.png",
+      "bytes": 4346219,
+      "sha256": "f77699dcd75832887056f1584a165322d1bc85279c89546e2b943f5e6f64c30d",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0608.png",
+      "bytes": 4345159,
+      "sha256": "3ea6378d7337268d0b072991fd3bc8b170249cdfb54eef749b6fc0eb5db9093d",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0609.png",
+      "bytes": 4343130,
+      "sha256": "73f168ce76b59ffa3bf3ad44708430225c7c03e0d03aa7ebb67931af6d8ce4bc",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0610.png",
+      "bytes": 4342402,
+      "sha256": "3a7df69040823c87679ea438388226709ce72657c4a601c8b58dc502b2cfd640",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0611.png",
+      "bytes": 4340516,
+      "sha256": "b6eb677ea3fdd01f1e9b6002dd8b0f5e8b8def159f39f1ff979f47ed665ce191",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0612.png",
+      "bytes": 4341335,
+      "sha256": "38a5e05c4ca7773363eb9eda3180332ab4c82730ab82557a8a4ebbfb74e54ae0",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0613.png",
+      "bytes": 4342406,
+      "sha256": "e615b6b4923726ce479e3c6910b420b5fba0cc0d89db697c538de050bd432504",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0614.png",
+      "bytes": 4341333,
+      "sha256": "c098055675335e1662b39ee7915a023111f87d1cca3e2643c98d632b583124d5",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0615.png",
+      "bytes": 4342507,
+      "sha256": "093137214765ee93d1640876e2fd8c4a1987bd3e5987b01ddb28197e392d0f2c",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0616.png",
+      "bytes": 4341309,
+      "sha256": "9e7f94633644594612e0d453ed9d768e03d72e5691dbc642669259f20f9e72e2",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0617.png",
+      "bytes": 4343818,
+      "sha256": "ca2f3cd72ec23823f3596abd57c1d7f99d659f6bcb5b59f9f03b2cfbca8e4a50",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0618.png",
+      "bytes": 4346218,
+      "sha256": "1d8d9933155badc7c29df449694b57945650abc73ecb6f845a3c7cd798340cf1",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0619.png",
+      "bytes": 4349024,
+      "sha256": "032a233ddd327e94b37f22bdd3a041a86de734368ddefa3529f61659898a05f1",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0620.png",
+      "bytes": 4352493,
+      "sha256": "1bd0c5cb63d45945fca4ae9f1cd1978041a94fc62e59e058a9475a9f6b2e3c05",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0621.png",
+      "bytes": 4352469,
+      "sha256": "a5418618c5cd8826ff67b7804b602b51160cf31c285e90a00276e1663c862f8f",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0622.png",
+      "bytes": 4354595,
+      "sha256": "f993104fd08cc193b0692080c3c319acf2e229fe68b10f4e1a8fbfe937087c33",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0623.png",
+      "bytes": 4355335,
+      "sha256": "8ba60799b992fc32a4f778a5b1374b690f9e8c23ee0dd2c4de89f92b04af3cd9",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0624.png",
+      "bytes": 4359751,
+      "sha256": "fa36945f817e4dde91a3a96d83f9534bc973b57f891a63c9d076f1b1a784e064",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0625.png",
+      "bytes": 4360574,
+      "sha256": "66a58d7d525d1415a2d08ea4cb0ac360d505021d60ff45bfc2c25ad100a7713f",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0626.png",
+      "bytes": 4362845,
+      "sha256": "be97b6c695c5fd5b8affbaa0823327d26ce3717567a4ff38d107f50283852aef",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0627.png",
+      "bytes": 4364182,
+      "sha256": "acd628296ae5b476f83e07235349dfd69eb52fc04eb904f315d0962d616f2dec",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0628.png",
+      "bytes": 4366654,
+      "sha256": "3d3075a73dc63c4141dfdf4b9c4115a6c65dc114ac3ec62bb0698a3bf1b6db41",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0629.png",
+      "bytes": 4366950,
+      "sha256": "d454220293f18296b2fd8ee34d2180f930e27fea8114125e1e720106539030a3",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0630.png",
+      "bytes": 4367799,
+      "sha256": "666e5f18d601992b6fb4d70d654729ca0fe56f814651a6ba6838b5ea026e350a",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0631.png",
+      "bytes": 4369686,
+      "sha256": "e45d3fce9c41013310de6af4ca2d9cdfb1a84ba0271130a01b82fb86d3691b89",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0632.png",
+      "bytes": 4369138,
+      "sha256": "c85a447105cb4e2a8af12af1c4ce041c8fe39cd7bf6ab8fe4ef599b0a4ebf4e4",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0633.png",
+      "bytes": 4369566,
+      "sha256": "ef9a6359f7c692d3573e60033c7923b8475c52ed1828a9baf2dc065944e9a4b1",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0634.png",
+      "bytes": 4367551,
+      "sha256": "b7d582cb1d71e4429bbe41d328e1c210cf4efae83869f279d65f4465b3709fe5",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0635.png",
+      "bytes": 4368934,
+      "sha256": "0e617e743615019c4df627ec617aa3cb7bd2ea727b43a43f120adffb3d362ce4",
+      "archive": "RATCHET-S09-F0592.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0636.png",
+      "bytes": 4368510,
+      "sha256": "b68139bf1dd0e919eb0ef2439e926be5470ba85c822a7615057533567b0becb4",
+      "archive": "RATCHET-S09-F0636.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0637.png",
+      "bytes": 4369892,
+      "sha256": "27f064f2a5b7517a0ff75f2eff7cd14e847faabd00a0a9103704cab256ac0c4c",
+      "archive": "RATCHET-S09-F0636.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0638.png",
+      "bytes": 4370731,
+      "sha256": "f7104474867ff02acf55394337d61b51f68d63d901f52cf8d85d73620d254640",
+      "archive": "RATCHET-S09-F0636.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0639.png",
+      "bytes": 4370745,
+      "sha256": "1679b3bd3d89ee1424a8a3c606193caf8fa0fef98f598882e1d458c5931dd1f6",
+      "archive": "RATCHET-S09-F0636.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0640.png",
+      "bytes": 4370484,
+      "sha256": "1cd251b7acfe19517fef8d8328ba398651b5e85927822ad2ef0df150a4e6c3f2",
+      "archive": "RATCHET-S09-F0636.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0641.png",
+      "bytes": 4370882,
+      "sha256": "6723ab4eb998fa6890ec0c263255b788e814072ee430679bfe8f553a5c3383b6",
+      "archive": "RATCHET-S09-F0636.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0642.png",
+      "bytes": 4369166,
+      "sha256": "d8d7e17e098b1375964fdd907244a947e8b8598202150f8d45d7375255d81225",
+      "archive": "RATCHET-S09-F0636.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0643.png",
+      "bytes": 4368939,
+      "sha256": "ee052a01cace2664694361811235636471fe9b516029ad921e0c3c55b433ad07",
+      "archive": "RATCHET-S09-F0636.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0644.png",
+      "bytes": 4367779,
+      "sha256": "61a0a4e652ed05aac1c4f5398ea04b15246e69ee3cc9cf907515ceafe62e8b36",
+      "archive": "RATCHET-S09-F0636.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0645.png",
+      "bytes": 4366153,
+      "sha256": "a074a782a97afacae81a62c0a5dbbc10a707d10c18cf3ec7c4eb2c8208f6fc87",
+      "archive": "RATCHET-S09-F0636.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0646.png",
+      "bytes": 4365821,
+      "sha256": "f67952b553c0ad6db8fb1b011dd0f53ce58186684abfc76c71906e45499d6d8c",
+      "archive": "RATCHET-S09-F0636.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0647.png",
+      "bytes": 4368322,
+      "sha256": "f4a1434cc30c800d11673521ea45bf2375e8da8209c46e69c78f4e3b46a154ae",
+      "archive": "RATCHET-S09-F0636.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    },
+    {
+      "path": "04_render/S09/S09_0648.png",
+      "bytes": 4366201,
+      "sha256": "1d76ab0039c567ce44e19d064f3c844f06e32a551e47a1d1190d8facc8a92d36",
+      "archive": "RATCHET-S09-F0636.zip",
+      "role": "Original 16-bit RGB PNG frame"
+    }
+  ],
+  "index_notes": "File list excludes manifest.json and SHA256SUMS to avoid recursion. SHA256SUMS also covers the manifest."
+}
