@@ -1,0 +1,6 @@
+item,role,version,source,redistributed,notes
+外部素材,无,无,无,否,无单独图片音频字体视频或模型文件
+Blender,建模和渲染,4.5.18 LTS,https://www.blender.org/about/license/,否,调用内置字体和 Cycles 引擎
+FFmpeg,编码与复核,9.0.2,https://ffmpeg.org/legal.html,否,命令行调用 libx264 编码器
+Python,制作脚本运行环境,3.13,https://docs.python.org/3/license.html,否,脚本未内嵌解释器
+OpenAI,AI 辅助创作,服务,https://openai.com/policies/terms-of-use/,否,授权限制详见 RIGHTS.md

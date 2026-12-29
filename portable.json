@@ -1,0 +1,18 @@
+{
+  "test": "Isolated folder on same computer, factory startup, no autoexec, CPU",
+  "frame": 444,
+  "size": [
+    640,
+    360
+  ],
+  "camera": "S07 / Double",
+  "hash": "38acea6a1e796eb8d17d1d2ba56e7d9e47e8429563e86d1e493c289bc41db83b",
+  "objects": 1131,
+  "actions": 40,
+  "materials": 33,
+  "rigs": 2,
+  "shots": 9,
+  "external_inputs": [],
+  "project_relative_output": "//../04_render/S01/S01_####",
+  "cpu_frame_bytes": 1130611
+}
